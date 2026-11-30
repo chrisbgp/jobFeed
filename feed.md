@@ -1,12 +1,89 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-11-29T14:35:47.644Z
+Letzte Aktualisierung: 2026-11-30T17:28:48.240Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 83 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 85 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1517356 – Systemtechnik für den First Level Support im Service Desk (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1517356)
+
+- Arbeitgeber: Ostwestfalen-Lippe-IT
+- Besoldung: –
+- Entgelt: TVöD-VKA E 9b
+- Ort: 33100 Paderborn
+- Entfernung: 92 km
+- Dienstort: Hybrid
+- Eingestellt: 30.11.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1517224 – Referentin/Referent (w/m/d) DevSecOps Cyberdome](https://www.interamt.de/koop/app/stelle?id=1517224)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: A14
+- Entgelt: TVöD-Bund E 14
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 30.11.2026
+- Bewerbungsfrist: 21.12.2026
+
+## [1517183 – IT-Business Analyst\*in Anforderungsmanagement](https://www.interamt.de/koop/app/stelle?id=1517183)
+
+- Arbeitgeber: Deutsche Forschungsgemeinschaft e. V.
+- Besoldung: –
+- Entgelt: TVöD-Bund E 11
+- Ort: 53175 Bonn
+- Entfernung: 93 km
+- Dienstort: Hybrid
+- Eingestellt: 30.11.2026
+- Bewerbungsfrist: 21.12.2026
+
+## [1517102 – INFORMATIKER\*IN / IT-INGENIEUR\*IN / ENGINEER KONTAKTSTELLE HIGH PERFORMANCE CLUSTER HOCHSCHULE.DIGITAL NIEDERSACHSEN](https://www.interamt.de/koop/app/stelle?id=1517102)
+
+- Arbeitgeber: Hochschule Osnabrück
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 49076 Osnabrück
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 30.11.2026
+- Bewerbungsfrist: 31.12.2026
+
+## [1517091 – Regierungsbeschäftigte/r als Sachbearbeitung für den Bereich IUK-Ermittlungen (Cybercrime)](https://www.interamt.de/koop/app/stelle?id=1517091)
+
+- Arbeitgeber: Kreispolizeibehörde Unna
+- Besoldung: –
+- Entgelt: TV-L E 11
+- Ort: 59423 Unna
+- Entfernung: 16 km
+- Dienstort: Hybrid
+- Eingestellt: 30.11.2026
+- Bewerbungsfrist: 25.12.2026
+
+## [1516545 – Referentin/Referenten (w/m/d) Digitalisierung Bau](https://www.interamt.de/koop/app/stelle?id=1516545)
+
+- Arbeitgeber: Bundesamt für Bauwesen und Raumordnung
+- Besoldung: –
+- Entgelt: TVöD-Bund E 13
+- Ort: 53179 Bonn
+- Entfernung: 95 km
+- Dienstort: Hybrid
+- Eingestellt: 30.11.2026
+- Bewerbungsfrist: 20.12.2026
+
+## [1515519 – Fachinformatiker/in (m/w/d) für die Datenforensik in der Zentralen Ausländerbehörde](https://www.interamt.de/koop/app/stelle?id=1515519)
+
+- Arbeitgeber: Kreis Coesfeld
+- Besoldung: –
+- Entgelt: TVöD-VKA E 10
+- Ort: 48653 Coesfeld
+- Entfernung: 53 km
+- Dienstort: Hybrid
+- Eingestellt: 30.11.2026
+- Bewerbungsfrist: 03.01.2027
 
 ## [1516827 – Sachbearbeiterinnen / Sachbearbeiter (w/m/d) im Referat T 33](https://www.interamt.de/koop/app/stelle?id=1516827)
 
@@ -360,17 +437,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 17.11.2026
 - Bewerbungsfrist: 08.12.2026
 
-## [1512815 – IT-Referent/-in (w/ m/ d) für IT-Client und Service Management](https://www.interamt.de/koop/app/stelle?id=1512815)
-
-- Arbeitgeber: Bundesamt für Soziale Sicherung
-- Besoldung: A14
-- Entgelt: TVöD-Bund E 14
-- Ort: 53113 Bonn
-- Entfernung: 93 km
-- Dienstort: Hybrid
-- Eingestellt: 16.11.2026
-- Bewerbungsfrist: 06.12.2026
-
 ## [1512676 – IT-Administrator/-in Citrix (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1512676)
 
 - Arbeitgeber: ITK Rheinland
@@ -381,70 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 16.11.2026
 - Bewerbungsfrist: 16.12.2026
-
-## [1512453 – Referatsleitungen (m/w/d) für die Abteilung IT im Bereich der Öffentlichen Sicherheit](https://www.interamt.de/koop/app/stelle?id=1512453)
-
-- Arbeitgeber: Bundesverwaltungsamt
-- Besoldung: A13h - A14
-- Entgelt: TVöD-Bund E 13
-- Ort: 50829 Köln
-- Entfernung: 73 km
-- Dienstort: Hybrid
-- Eingestellt: 13.11.2026
-- Bewerbungsfrist: 30.11.2026
-
-## [1512397 – Experte (m/w/d) eHealth und Telematikinfrastruktur](https://www.interamt.de/koop/app/stelle?id=1512397)
-
-- Arbeitgeber: Kassenärztliche Vereinigung Westfalen-Lippe
-- Besoldung: –
-- Entgelt: TV-L E 11 - TV-L E 12
-- Ort: 44141 Dortmund
-- Entfernung: 0 km
-- Dienstort: Hybrid
-- Eingestellt: 13.11.2026
-- Bewerbungsfrist: 11.12.2026
-
-## [1512278 – Applikationsmanager:in Linux und Kubernetes (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1512278)
-
-- Arbeitgeber: GKD Recklinghausen, Zweckverband
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10 - TVöD-VKA E 11
-- Ort: 45665 Recklinghausen
-- Entfernung: 21 km
-- Dienstort: Hybrid
-- Eingestellt: 13.11.2026
-- Bewerbungsfrist: 31.01.2027
-
-## [1511957 – Fachberater\*in HPC (HPC-Consultant) (w/m/d) für das hpcFachCluster.nrw@UARuhr](https://www.interamt.de/koop/app/stelle?id=1511957)
-
-- Arbeitgeber: Universität Duisburg-Essen
-- Besoldung: –
-- Entgelt: TV-L E 13
-- Ort: 45141 Essen
-- Entfernung: 32 km
-- Dienstort: Hybrid
-- Eingestellt: 12.11.2026
-- Bewerbungsfrist: 14.12.2026
-
-## [1511659 – Applicationmanager\*In mit dem Schwerpunkt DMS (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1511659)
-
-- Arbeitgeber: Ennepe-Ruhr-Kreis
-- Besoldung: A11
-- Entgelt: TVöD-VKA E 10
-- Ort: 58332 Schwelm
-- Entfernung: 29 km
-- Dienstort: Hybrid
-- Eingestellt: 12.11.2026
-- Bewerbungsfrist: 03.12.2026
-
-## [1511522 – Administrative Betreuung SAP (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1511522)
-
-- Arbeitgeber: Stadt Ratingen
-- Besoldung: –
-- Entgelt: TVöD-VKA E 11
-- Ort: 40878 Ratingen
-- Entfernung: 50 km
-- Dienstort: Vor Ort
-- Eingestellt: 12.11.2026
-- Bewerbungsfrist: 03.12.2026
 
