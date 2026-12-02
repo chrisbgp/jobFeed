@@ -1,12 +1,67 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-11-30T17:28:48.240Z
+Letzte Aktualisierung: 2026-12-02T00:26:51.865Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 85 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 83 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1515743 – IT-Administratior/in (m/w/d) - Anwendersupport, Fachanwendungen und Systembetreuung](https://www.interamt.de/koop/app/stelle?id=1515743)
+
+- Arbeitgeber: Stadt Heiligenhaus
+- Besoldung: –
+- Entgelt: TVöD-VKA E 9b
+- Ort: 42579 Heiligenhaus
+- Entfernung: 41 km
+- Dienstort: Hybrid
+- Eingestellt: 02.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1517464 – IT-Projektleitung (m/w/d) im Bereich der Öffentlichen Sicherheit](https://www.interamt.de/koop/app/stelle?id=1517464)
+
+- Arbeitgeber: Bundesverwaltungsamt
+- Besoldung: A13h - A14
+- Entgelt: TVöD-Bund E 13
+- Ort: 50829 Köln
+- Entfernung: 73 km
+- Dienstort: Hybrid
+- Eingestellt: 01.12.2026
+- Bewerbungsfrist: 22.12.2026
+
+## [1516254 – Sachbearbeiterin oder Sachbearbeiter (m/w/d) für IT-Infrastruktur](https://www.interamt.de/koop/app/stelle?id=1516254)
+
+- Arbeitgeber: Auswärtiges Amt
+- Besoldung: A11
+- Entgelt: TVöD-Bund E 11
+- Ort: 53113 Bonn
+- Entfernung: 93 km
+- Dienstort: Hybrid
+- Eingestellt: 01.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1515855 – Bürosachbearbeiter\*in (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1515855)
+
+- Arbeitgeber: Bundesamt für Strahlenschutz
+- Besoldung: A8
+- Entgelt: TVöD-Bund E 8
+- Ort: 53175 Bonn
+- Entfernung: 93 km
+- Dienstort: Hybrid
+- Eingestellt: 01.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1399796 – IT-Systemadministrator \[m/w/d\]](https://www.interamt.de/koop/app/stelle?id=1399796)
+
+- Arbeitgeber: Kommunale Datenverarbeitungszentrale (kdvz)
+- Besoldung: –
+- Entgelt: TVöD-VKA E 8 - TVöD-VKA E 10
+- Ort: 50226 Frechen
+- Entfernung: 82 km
+- Dienstort: Hybrid
+- Eingestellt: 01.12.2026
+- Bewerbungsfrist: 31.12.2026
 
 ## [1517356 – Systemtechnik für den First Level Support im Service Desk (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1517356)
 
@@ -382,28 +437,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 19.11.2026
 - Bewerbungsfrist: 16.12.2026
 
-## [1513624 – Referentin/Referent (w/m/d) im Referat D 15 eID-Lösungen für die digitale Verwaltung](https://www.interamt.de/koop/app/stelle?id=1513624)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: A14
-- Entgelt: TVöD-Bund E 14
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 18.11.2026
-- Bewerbungsfrist: 15.12.2026
-
-## [1513533 – Sachbearbeiterin/Sachbearbeiter (m/w/d) IT-Systembetreuung/User Help Desk](https://www.interamt.de/koop/app/stelle?id=1513533)
-
-- Arbeitgeber: Stadt Gummersbach
-- Besoldung: –
-- Entgelt: TVöD-VKA E 9b
-- Ort: 51643 Gummersbach
-- Entfernung: 55 km
-- Dienstort: Hybrid
-- Eingestellt: 18.11.2026
-- Bewerbungsfrist: 16.12.2026
-
 ## [1513458 – SAP Rechnungswesen Anwendungsbetreuer\*in (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1513458)
 
 - Arbeitgeber: Stadt Münster
@@ -414,37 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 18.11.2026
 - Bewerbungsfrist: 06.12.2026
-
-## [1513350 – IT-Systemadministrator\*in Anwendungsbereitstellung (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1513350)
-
-- Arbeitgeber: Stadt Herne
-- Besoldung: –
-- Entgelt: TVöD-Bund E 10
-- Ort: 44623 Herne
-- Entfernung: 17 km
-- Dienstort: Hybrid
-- Eingestellt: 17.11.2026
-- Bewerbungsfrist: 09.12.2026
-
-## [1512703 – Mitarbeiter\*in Application Support (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1512703)
-
-- Arbeitgeber: Bundesanstalt für Finanzdienstleistungsaufsicht
-- Besoldung: –
-- Entgelt: TVöD-Bund E 8
-- Ort: 53117 Bonn
-- Entfernung: 91 km
-- Dienstort: Hybrid
-- Eingestellt: 17.11.2026
-- Bewerbungsfrist: 08.12.2026
-
-## [1512676 – IT-Administrator/-in Citrix (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1512676)
-
-- Arbeitgeber: ITK Rheinland
-- Besoldung: –
-- Entgelt: TVöD-VKA E 9a - TVöD-VKA E 10
-- Ort: 41460 Neuss
-- Entfernung: 64 km
-- Dienstort: Hybrid
-- Eingestellt: 16.11.2026
-- Bewerbungsfrist: 16.12.2026
 
