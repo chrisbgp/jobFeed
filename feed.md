@@ -1,12 +1,100 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-02T00:26:51.865Z
+Letzte Aktualisierung: 2026-12-04T06:23:41.216Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 83 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 80 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1518332 – (Junior) Anwendungsmanagerin/ Anwendungsmanager (w/m/d) in der Personalabrechnung SAP HCM - befristet](https://www.interamt.de/koop/app/stelle?id=1518332)
+
+- Arbeitgeber: Informationstechnikzentrum Bund
+- Besoldung: –
+- Entgelt: TVöD-Bund E 10
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 03.12.2026
+- Bewerbungsfrist: 21.12.2026
+
+## [1514589 – Sachbearbeiter/in (m/w/d) Qualitätssicherung](https://www.interamt.de/koop/app/stelle?id=1514589)
+
+- Arbeitgeber: Sozialversicherung für Landwirtschaft, Forsten und Gartenbau
+- Besoldung: A10
+- Entgelt: TVöD-Bund E 10
+- Ort: 40549 Düsseldorf
+- Entfernung: 61 km
+- Dienstort: Hybrid
+- Eingestellt: 03.12.2026
+- Bewerbungsfrist: 27.12.2026
+
+## [1514586 – Sachbearbeiter/in (m/w/d) Qualitätssicherung](https://www.interamt.de/koop/app/stelle?id=1514586)
+
+- Arbeitgeber: Sozialversicherung für Landwirtschaft, Forsten und Gartenbau
+- Besoldung: A10
+- Entgelt: TVöD-Bund E 10
+- Ort: 48147 Münster
+- Entfernung: 54 km
+- Dienstort: Hybrid
+- Eingestellt: 03.12.2026
+- Bewerbungsfrist: 27.12.2026
+
+## [1518089 – DevOps Engineer für Lernsysteme / Moodle](https://www.interamt.de/koop/app/stelle?id=1518089)
+
+- Arbeitgeber: Fernuniversität in Hagen
+- Besoldung: –
+- Entgelt: TV-L E 11 - TV-L E 13
+- Ort: 58097 Hagen
+- Entfernung: 16 km
+- Dienstort: Hybrid
+- Eingestellt: 02.12.2026
+- Bewerbungsfrist: 06.01.2027
+
+## [1518053 – mehrere Referentinnen / Referenten. (w / m / d) - Bonn](https://www.interamt.de/koop/app/stelle?id=1518053)
+
+- Arbeitgeber: Bundesministerium für Gesundheit
+- Besoldung: A14
+- Entgelt: TVöD-Bund E 14
+- Ort: 53123 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 02.12.2026
+- Bewerbungsfrist: 05.01.2027
+
+## [1518026 – mehrere Sachbearbeiterinnen / Sachbearbeiter (w/m/d) für das Referat Z 23 Informationstechnologie - Bonn](https://www.interamt.de/koop/app/stelle?id=1518026)
+
+- Arbeitgeber: Bundesministerium für Gesundheit
+- Besoldung: A11 - A12
+- Entgelt: TVöD-Bund E 11
+- Ort: 53123 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 02.12.2026
+- Bewerbungsfrist: 05.01.2027
+
+## [1517934 – Koordinator\_in Schul-IT & Digitalisierung (m/w/d) Schulverwaltung](https://www.interamt.de/koop/app/stelle?id=1517934)
+
+- Arbeitgeber: Kreisstadt Mettmann
+- Besoldung: –
+- Entgelt: TVöD-VKA E 9b
+- Ort: 40822 Mettmann
+- Entfernung: 45 km
+- Dienstort: Hybrid
+- Eingestellt: 02.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1517882 – IT-Unterstützung Landtagswahl (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1517882)
+
+- Arbeitgeber: Stadt Münster
+- Besoldung: –
+- Entgelt: TVöD-VKA E 4
+- Ort: 48143 Münster
+- Entfernung: 52 km
+- Dienstort: Vor Ort
+- Eingestellt: 02.12.2026
+- Bewerbungsfrist: 20.12.2026
 
 ## [1515743 – IT-Administratior/in (m/w/d) - Anwendersupport, Fachanwendungen und Systembetreuung](https://www.interamt.de/koop/app/stelle?id=1515743)
 
@@ -349,28 +437,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 21.11.2026
 - Bewerbungsfrist: 07.12.2026
 
-## [1514829 – Koordinator\*in IT für den Trainingsbereich (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1514829)
-
-- Arbeitgeber: Essener Arbeit-Beschäftigungsgesellschaft mbH
-- Besoldung: –
-- Entgelt: 3500 - 4000
-- Ort: 45356 Essen
-- Entfernung: 36 km
-- Dienstort: Hybrid
-- Eingestellt: 20.11.2026
-- Bewerbungsfrist: 04.12.2026
-
-## [1514503 – Netzwerkarchitekt\*in (w/m/d) für Campus-Netzwerke](https://www.interamt.de/koop/app/stelle?id=1514503)
-
-- Arbeitgeber: Hochschule Düsseldorf
-- Besoldung: –
-- Entgelt: TV-L E 13
-- Ort: 40476 Düsseldorf
-- Entfernung: 56 km
-- Dienstort: Hybrid
-- Eingestellt: 20.11.2026
-- Bewerbungsfrist: 16.12.2026
-
 ## [1513939 – Softwaretesterin/Softwaretester (w/m/d) in Duisburg](https://www.interamt.de/koop/app/stelle?id=1513939)
 
 - Arbeitgeber: Landesamt für zentrale polizeiliche Dienste NRW
@@ -381,70 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 20.11.2026
 - Bewerbungsfrist: 18.12.2026
-
-## [1512640 – IT-Systemverantwortliche/r (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1512640)
-
-- Arbeitgeber: Stadt Emmerich am Rhein
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10
-- Ort: 46446 Emmerich am Rhein
-- Entfernung: 91 km
-- Dienstort: Hybrid
-- Eingestellt: 20.11.2026
-- Bewerbungsfrist: 11.12.2026
-
-## [1511717 – Projektleiterin / Projektleiter my.NRW (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1511717)
-
-- Arbeitgeber: Landesbetrieb Information und Technik NRW
-- Besoldung: –
-- Entgelt: TV-L E 15
-- Ort: 40472 Düsseldorf
-- Entfernung: 55 km
-- Dienstort: Hybrid
-- Eingestellt: 20.11.2026
-- Bewerbungsfrist: 31.12.2026
-
-## [1514048 – Regierungsbeschäftigte/r (EG 8) im Bereich IT-Aufbau und Datenpflege (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1514048)
-
-- Arbeitgeber: Polizeipräsidium Düsseldorf
-- Besoldung: –
-- Entgelt: TV-L E 8
-- Ort: 40219 Düsseldorf
-- Entfernung: 60 km
-- Dienstort: Hybrid
-- Eingestellt: 19.11.2026
-- Bewerbungsfrist: 15.12.2026
-
-## [1513742 – Mitarbeiter\*in (w/m/d) für Projektkoordination und Systembetrieb im Bereich MVZ](https://www.interamt.de/koop/app/stelle?id=1513742)
-
-- Arbeitgeber: Universität zu Köln
-- Besoldung: –
-- Entgelt: TV-L E 10
-- Ort: 50931 Köln
-- Entfernung: 76 km
-- Dienstort: Hybrid
-- Eingestellt: 19.11.2026
-- Bewerbungsfrist: 03.12.2026
-
-## [1512694 – KI-Consultant (w/m/d) im Projekt KISPER](https://www.interamt.de/koop/app/stelle?id=1512694)
-
-- Arbeitgeber: Landesamt für zentrale polizeiliche Dienste NRW
-- Besoldung: –
-- Entgelt: TV-L E 13
-- Ort: 47059 Duisburg
-- Entfernung: 51 km
-- Dienstort: Hybrid
-- Eingestellt: 19.11.2026
-- Bewerbungsfrist: 16.12.2026
-
-## [1513458 – SAP Rechnungswesen Anwendungsbetreuer\*in (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1513458)
-
-- Arbeitgeber: Stadt Münster
-- Besoldung: A11
-- Entgelt: TVöD-VKA E 9a
-- Ort: 48153 Münster
-- Entfernung: 49 km
-- Dienstort: Hybrid
-- Eingestellt: 18.11.2026
-- Bewerbungsfrist: 06.12.2026
 
