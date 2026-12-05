@@ -1,12 +1,34 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-04T06:23:41.216Z
+Letzte Aktualisierung: 2026-12-05T14:44:40.876Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 80 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 79 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1518832 – System Engineers - Netzwerk & Infrastrukturdienste (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1518832)
+
+- Arbeitgeber: Hochschule Ruhr West
+- Besoldung: –
+- Entgelt: TV-L E 11
+- Ort: 45479 Mülheim an der Ruhr
+- Entfernung: 43 km
+- Dienstort: Hybrid
+- Eingestellt: 04.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1518342 – DV-Koordinator/in (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1518342)
+
+- Arbeitgeber: Deutsche Rentenversicherung Rheinland
+- Besoldung: –
+- Entgelt: TV-TgDRV-Beschaeftigte E11
+- Ort: 40215 Düsseldorf
+- Entfernung: 59 km
+- Dienstort: Hybrid
+- Eingestellt: 04.12.2026
+- Bewerbungsfrist: 01.01.2027
 
 ## [1518332 – (Junior) Anwendungsmanagerin/ Anwendungsmanager (w/m/d) in der Personalabrechnung SAP HCM - befristet](https://www.interamt.de/koop/app/stelle?id=1518332)
 
@@ -425,26 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 23.11.2026
 - Bewerbungsfrist: 14.12.2026
-
-## [1512978 – Personalentwickler/ Personalentwicklerin Schwerpunkt E-Learning (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1512978)
-
-- Arbeitgeber: Landschaftsverband Westfalen-Lippe
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10
-- Ort: 48147 Münster
-- Entfernung: 52 km
-- Dienstort: Hybrid
-- Eingestellt: 21.11.2026
-- Bewerbungsfrist: 07.12.2026
-
-## [1513939 – Softwaretesterin/Softwaretester (w/m/d) in Duisburg](https://www.interamt.de/koop/app/stelle?id=1513939)
-
-- Arbeitgeber: Landesamt für zentrale polizeiliche Dienste NRW
-- Besoldung: –
-- Entgelt: TV-L E 11
-- Ort: 47059 Duisburg
-- Entfernung: 51 km
-- Dienstort: Hybrid
-- Eingestellt: 20.11.2026
-- Bewerbungsfrist: 18.12.2026
 

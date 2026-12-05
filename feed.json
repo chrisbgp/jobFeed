@@ -12,11 +12,39 @@
     ],
     "max_results": 40
   },
-  "generated_at": "2026-12-04T06:23:41.216Z",
-  "source_results": 80,
+  "generated_at": "2026-12-05T14:44:40.876Z",
+  "source_results": 79,
   "limited": true,
   "visible_results": 40,
   "jobs": [
+    {
+      "id": "1518832",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1518832",
+      "employer": "Hochschule Ruhr West",
+      "title": "System Engineers - Netzwerk & Infrastrukturdienste (w/m/d)",
+      "grade": "",
+      "pay": "TV-L E 11",
+      "location": "45479 Mülheim an der Ruhr",
+      "distance": "43 km",
+      "workplace": "Hybrid",
+      "posted": "04.12.2026",
+      "deadline": "03.01.2027",
+      "row_text": "1518832 Stellenausschreibung öffnen | Hochschule Ruhr West | System Engineers - Netzwerk & Infrastrukturdienste (w/m/d) |  | TV-L E 11 | 45479 Mülheim an der Ruhr | 43 km | Hybrid | 04.12.2026 | 03.01.2027"
+    },
+    {
+      "id": "1518342",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1518342",
+      "employer": "Deutsche Rentenversicherung Rheinland",
+      "title": "DV-Koordinator/in (m/w/d)",
+      "grade": "",
+      "pay": "TV-TgDRV-Beschaeftigte E11",
+      "location": "40215 Düsseldorf",
+      "distance": "59 km",
+      "workplace": "Hybrid",
+      "posted": "04.12.2026",
+      "deadline": "01.01.2027",
+      "row_text": "1518342 Stellenausschreibung öffnen | Deutsche Rentenversicherung Rheinland | DV-Koordinator/in (m/w/d) |  | TV-TgDRV-Beschaeftigte E11 | 40215 Düsseldorf | 59 km | Hybrid | 04.12.2026 | 01.01.2027"
+    },
     {
       "id": "1518332",
       "url": "https://www.interamt.de/koop/app/stelle?id=1518332",
@@ -548,34 +576,6 @@
       "posted": "23.11.2026",
       "deadline": "14.12.2026",
       "row_text": "1515042 Stellenausschreibung öffnen | Stadt Ratingen | Innovationsmanagement (m/w/d) | A12 | TVöD-VKA E 11 | 40878 Ratingen | 50 km | Hybrid | 23.11.2026 | 14.12.2026"
-    },
-    {
-      "id": "1512978",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1512978",
-      "employer": "Landschaftsverband Westfalen-Lippe",
-      "title": "Personalentwickler/ Personalentwicklerin Schwerpunkt E-Learning (w/m/d)",
-      "grade": "",
-      "pay": "TVöD-VKA E 10",
-      "location": "48147 Münster",
-      "distance": "52 km",
-      "workplace": "Hybrid",
-      "posted": "21.11.2026",
-      "deadline": "07.12.2026",
-      "row_text": "1512978 Stellenausschreibung öffnen | Landschaftsverband Westfalen-Lippe | Personalentwickler/ Personalentwicklerin Schwerpunkt E-Learning (w/m/d) |  | TVöD-VKA E 10 | 48147 Münster | 52 km | Hybrid | 21.11.2026 | 07.12.2026"
-    },
-    {
-      "id": "1513939",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1513939",
-      "employer": "Landesamt für zentrale polizeiliche Dienste NRW",
-      "title": "Softwaretesterin/Softwaretester (w/m/d) in Duisburg",
-      "grade": "",
-      "pay": "TV-L E 11",
-      "location": "47059 Duisburg",
-      "distance": "51 km",
-      "workplace": "Hybrid",
-      "posted": "20.11.2026",
-      "deadline": "18.12.2026",
-      "row_text": "1513939 Stellenausschreibung öffnen | Landesamt für zentrale polizeiliche Dienste NRW | Softwaretesterin/Softwaretester (w/m/d) in Duisburg |  | TV-L E 11 | 47059 Duisburg | 51 km | Hybrid | 20.11.2026 | 18.12.2026"
     }
   ]
 }

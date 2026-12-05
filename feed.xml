@@ -5,9 +5,39 @@
     <link>https://chrisbgp.github.io/jobFeed/</link>
     <description>IT-Stellen für Berufstätige im öffentlichen Dienst im Umkreis von 100 km Luftlinie um Dortmund, Deutschland. Bis zu 40 neueste Treffer. Quelle: INTERAMT.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:23:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:44:40 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://chrisbgp.github.io/jobFeed/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>System Engineers - Netzwerk &amp; Infrastrukturdienste (w/m/d) – 45479 Mülheim an der Ruhr</title>
+      <link>https://www.interamt.de/koop/app/stelle?id=1518832</link>
+      <guid isPermaLink="true">https://www.interamt.de/koop/app/stelle?id=1518832</guid>
+      <description>Arbeitgeber: Hochschule Ruhr West&lt;br /&gt;
+Ort: 45479 Mülheim an der Ruhr&lt;br /&gt;
+Entfernung: 43 km&lt;br /&gt;
+Dienstort: Hybrid&lt;br /&gt;
+Besoldung: –&lt;br /&gt;
+Entgelt: TV-L E 11&lt;br /&gt;
+Eingestellt: 04.12.2026&lt;br /&gt;
+Bewerbungsfrist: 03.01.2027</description>
+      <category>IT und Telekommunikation</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>DV-Koordinator/in (m/w/d) – 40215 Düsseldorf</title>
+      <link>https://www.interamt.de/koop/app/stelle?id=1518342</link>
+      <guid isPermaLink="true">https://www.interamt.de/koop/app/stelle?id=1518342</guid>
+      <description>Arbeitgeber: Deutsche Rentenversicherung Rheinland&lt;br /&gt;
+Ort: 40215 Düsseldorf&lt;br /&gt;
+Entfernung: 59 km&lt;br /&gt;
+Dienstort: Hybrid&lt;br /&gt;
+Besoldung: –&lt;br /&gt;
+Entgelt: TV-TgDRV-Beschaeftigte E11&lt;br /&gt;
+Eingestellt: 04.12.2026&lt;br /&gt;
+Bewerbungsfrist: 01.01.2027</description>
+      <category>IT und Telekommunikation</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>(Junior) Anwendungsmanagerin/ Anwendungsmanager (w/m/d) in der Personalabrechnung SAP HCM - befristet – 53175 Bonn</title>
       <link>https://www.interamt.de/koop/app/stelle?id=1518332</link>
@@ -577,36 +607,6 @@ Eingestellt: 23.11.2026&lt;br /&gt;
 Bewerbungsfrist: 14.12.2026</description>
       <category>IT und Telekommunikation</category>
       <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Personalentwickler/ Personalentwicklerin Schwerpunkt E-Learning (w/m/d) – 48147 Münster</title>
-      <link>https://www.interamt.de/koop/app/stelle?id=1512978</link>
-      <guid isPermaLink="true">https://www.interamt.de/koop/app/stelle?id=1512978</guid>
-      <description>Arbeitgeber: Landschaftsverband Westfalen-Lippe&lt;br /&gt;
-Ort: 48147 Münster&lt;br /&gt;
-Entfernung: 52 km&lt;br /&gt;
-Dienstort: Hybrid&lt;br /&gt;
-Besoldung: –&lt;br /&gt;
-Entgelt: TVöD-VKA E 10&lt;br /&gt;
-Eingestellt: 21.11.2026&lt;br /&gt;
-Bewerbungsfrist: 07.12.2026</description>
-      <category>IT und Telekommunikation</category>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Softwaretesterin/Softwaretester (w/m/d) in Duisburg – 47059 Duisburg</title>
-      <link>https://www.interamt.de/koop/app/stelle?id=1513939</link>
-      <guid isPermaLink="true">https://www.interamt.de/koop/app/stelle?id=1513939</guid>
-      <description>Arbeitgeber: Landesamt für zentrale polizeiliche Dienste NRW&lt;br /&gt;
-Ort: 47059 Duisburg&lt;br /&gt;
-Entfernung: 51 km&lt;br /&gt;
-Dienstort: Hybrid&lt;br /&gt;
-Besoldung: –&lt;br /&gt;
-Entgelt: TV-L E 11&lt;br /&gt;
-Eingestellt: 20.11.2026&lt;br /&gt;
-Bewerbungsfrist: 18.12.2026</description>
-      <category>IT und Telekommunikation</category>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
 </rss>
