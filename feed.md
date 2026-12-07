@@ -1,12 +1,67 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-06T14:44:18.529Z
+Letzte Aktualisierung: 2026-12-07T17:37:15.395Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 79 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 76 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1519468 – Datenbankadministrator/-in – Schwerpunkt SAP HANA (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1519468)
+
+- Arbeitgeber: ITK Rheinland
+- Besoldung: –
+- Entgelt: TVöD-VKA E 9a - TVöD-VKA E 11
+- Ort: 41460 Neuss
+- Entfernung: 64 km
+- Dienstort: Hybrid
+- Eingestellt: 07.12.2026
+- Bewerbungsfrist: 07.01.2027
+
+## [1519467 – Systemadministrator/in (m/w/d) Netzwerk](https://www.interamt.de/koop/app/stelle?id=1519467)
+
+- Arbeitgeber: Stadt Krefeld
+- Besoldung: –
+- Entgelt: TVöD-VKA E 11
+- Ort: 47803 Krefeld
+- Entfernung: 68 km
+- Dienstort: Hybrid
+- Eingestellt: 07.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1519316 – Sachbearbeitung E-Government (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1519316)
+
+- Arbeitgeber: Stadt Ennepetal
+- Besoldung: –
+- Entgelt: TVöD-VKA E 9a
+- Ort: 58256 Ennepetal
+- Entfernung: 25 km
+- Dienstort: Hybrid
+- Eingestellt: 07.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1517914 – Koordinatorin/Koordinator (m/w/d) Digitale Innovation, KI und Automatisierung](https://www.interamt.de/koop/app/stelle?id=1517914)
+
+- Arbeitgeber: Stadt Gummersbach
+- Besoldung: A12
+- Entgelt: TVöD-VKA E 11
+- Ort: 51643 Gummersbach
+- Entfernung: 55 km
+- Dienstort: Hybrid
+- Eingestellt: 07.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1512995 – IT-Produktbetreuung - Schwerpunkt Standardanwendungen (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1512995)
+
+- Arbeitgeber: Bundesanstalt für Immobilienaufgaben
+- Besoldung: –
+- Entgelt: TVöD-Bund E 12
+- Ort: 53119 Bonn
+- Entfernung: 91 km
+- Dienstort: Hybrid
+- Eingestellt: 07.12.2026
+- Bewerbungsfrist: 03.01.2027
 
 ## [1518832 – System Engineers - Netzwerk & Infrastrukturdienste (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1518832)
 
@@ -371,17 +426,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 25.11.2026
 - Bewerbungsfrist: 31.12.2026
 
-## [1515765 – Teamleitung Sales & Business Development (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1515765)
-
-- Arbeitgeber: Stadt Münster
-- Besoldung: –
-- Entgelt: TVöD-VKA E 13
-- Ort: 48153 Münster
-- Entfernung: 49 km
-- Dienstort: Hybrid
-- Eingestellt: 25.11.2026
-- Bewerbungsfrist: 20.12.2026
-
 ## [1515706 – Sachbearbeiterinnen / Sachbearbeiter (w/m/d) im Referat T 33 IT-Sicherheits- und IT-Servicemanagement](https://www.interamt.de/koop/app/stelle?id=1515706)
 
 - Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
@@ -403,48 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 25.11.2026
 - Bewerbungsfrist: 16.12.2026
-
-## [1515436 – IT Strategy Development Manager (f/m/d)](https://www.interamt.de/koop/app/stelle?id=1515436)
-
-- Arbeitgeber: Deutsches Zentrum für Neurodegenerative Erkrankungen e. V.
-- Besoldung: –
-- Entgelt: TVöD-Bund E 13 - TVöD-Bund E 14
-- Ort: 53127 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 24.11.2026
-- Bewerbungsfrist: 15.12.2026
-
-## [1515197 – (Wirtschafts-)informatiker\*in](https://www.interamt.de/koop/app/stelle?id=1515197)
-
-- Arbeitgeber: Gebäudemanagement der Stadt Wuppertal
-- Besoldung: –
-- Entgelt: TVöD-VKA E 11
-- Ort: 42119 Wuppertal
-- Entfernung: 37 km
-- Dienstort: Hybrid
-- Eingestellt: 23.11.2026
-- Bewerbungsfrist: 18.12.2026
-
-## [1515053 – Veranstaltungstechniker\*in (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1515053)
-
-- Arbeitgeber: Hochschule für Musik und Tanz Köln
-- Besoldung: –
-- Entgelt: TV-L E 8
-- Ort: 50668 Köln
-- Entfernung: 73 km
-- Dienstort: Vor Ort
-- Eingestellt: 23.11.2026
-- Bewerbungsfrist: 17.12.2026
-
-## [1515042 – Innovationsmanagement (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1515042)
-
-- Arbeitgeber: Stadt Ratingen
-- Besoldung: A12
-- Entgelt: TVöD-VKA E 11
-- Ort: 40878 Ratingen
-- Entfernung: 50 km
-- Dienstort: Hybrid
-- Eingestellt: 23.11.2026
-- Bewerbungsfrist: 14.12.2026
 
