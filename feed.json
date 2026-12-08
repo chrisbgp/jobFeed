@@ -12,11 +12,39 @@
     ],
     "max_results": 40
   },
-  "generated_at": "2026-12-07T17:37:15.395Z",
-  "source_results": 76,
+  "generated_at": "2026-12-08T17:21:09.696Z",
+  "source_results": 77,
   "limited": true,
   "visible_results": 40,
   "jobs": [
+    {
+      "id": "1520078",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1520078",
+      "employer": "Ostwestfalen-Lippe-IT",
+      "title": "Fachinformatik Application-Management DMS/ECM (m/w/d)",
+      "grade": "",
+      "pay": "TVöD-VKA E 10",
+      "location": "33100 Paderborn",
+      "distance": "92 km",
+      "workplace": "Hybrid",
+      "posted": "08.12.2026",
+      "deadline": "03.01.2027",
+      "row_text": "1520078 Stellenausschreibung öffnen | Ostwestfalen-Lippe-IT | Fachinformatik Application-Management DMS/ECM (m/w/d) |  | TVöD-VKA E 10 | 33100 Paderborn | 92 km | Hybrid | 08.12.2026 | 03.01.2027"
+    },
+    {
+      "id": "1520022",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1520022",
+      "employer": "Stadt Wiehl",
+      "title": "IT-Administrator/in",
+      "grade": "",
+      "pay": "TVöD-VKA E 11",
+      "location": "51674 Wiehl",
+      "distance": "64 km",
+      "workplace": "Vor Ort",
+      "posted": "08.12.2026",
+      "deadline": "24.01.2027",
+      "row_text": "1520022 Stellenausschreibung öffnen | Stadt Wiehl | IT-Administrator/in |  | TVöD-VKA E 11 | 51674 Wiehl | 64 km | Vor Ort | 08.12.2026 | 24.01.2027"
+    },
     {
       "id": "1519468",
       "url": "https://www.interamt.de/koop/app/stelle?id=1519468",
@@ -534,34 +562,6 @@
       "posted": "26.11.2026",
       "deadline": "23.12.2026",
       "row_text": "1513603 Stellenausschreibung öffnen | Landeskriminalamt NRW | Sachbearbeiterin / Sachbearbeiter (w/m/d) Digitale Forensik/Elektrotechnik |  | TV-L E 12 | 40221 Düsseldorf | 59 km | Hybrid | 26.11.2026 | 23.12.2026"
-    },
-    {
-      "id": "1515856",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1515856",
-      "employer": "Verbandsgemeinde Asbach",
-      "title": "Sachbearbeiter/in (m/w/d) für die EDV",
-      "grade": "",
-      "pay": "TVöD-VKA E 10",
-      "location": "53567 Asbach",
-      "distance": "95 km",
-      "workplace": "Hybrid",
-      "posted": "25.11.2026",
-      "deadline": "31.12.2026",
-      "row_text": "1515856 Stellenausschreibung öffnen | Verbandsgemeinde Asbach | Sachbearbeiter/in (m/w/d) für die EDV |  | TVöD-VKA E 10 | 53567 Asbach | 95 km | Hybrid | 25.11.2026 | 31.12.2026"
-    },
-    {
-      "id": "1515706",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1515706",
-      "employer": "Bundesamt für Sicherheit in der Informationstechnik",
-      "title": "Sachbearbeiterinnen / Sachbearbeiter (w/m/d) im Referat T 33 IT-Sicherheits- und IT-Servicemanagement",
-      "grade": "",
-      "pay": "TVöD-Bund E 12",
-      "location": "53175 Bonn",
-      "distance": "94 km",
-      "workplace": "Hybrid",
-      "posted": "25.11.2026",
-      "deadline": "21.12.2026",
-      "row_text": "1515706 Stellenausschreibung öffnen | Bundesamt für Sicherheit in der Informationstechnik | Sachbearbeiterinnen / Sachbearbeiter (w/m/d) im Referat T 33 IT-Sicherheits- und IT-Servicemanagement |  | TVöD-Bund E 12 | 53175 Bonn | 94 km | Hybrid | 25.11.2026 | 21.12.2026"
     },
     {
       "id": "1514504",

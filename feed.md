@@ -1,12 +1,34 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-07T17:37:15.395Z
+Letzte Aktualisierung: 2026-12-08T17:21:09.696Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 76 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 77 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1520078 – Fachinformatik Application-Management DMS/ECM (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520078)
+
+- Arbeitgeber: Ostwestfalen-Lippe-IT
+- Besoldung: –
+- Entgelt: TVöD-VKA E 10
+- Ort: 33100 Paderborn
+- Entfernung: 92 km
+- Dienstort: Hybrid
+- Eingestellt: 08.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1520022 – IT-Administrator/in](https://www.interamt.de/koop/app/stelle?id=1520022)
+
+- Arbeitgeber: Stadt Wiehl
+- Besoldung: –
+- Entgelt: TVöD-VKA E 11
+- Ort: 51674 Wiehl
+- Entfernung: 64 km
+- Dienstort: Vor Ort
+- Eingestellt: 08.12.2026
+- Bewerbungsfrist: 24.01.2027
 
 ## [1519468 – Datenbankadministrator/-in – Schwerpunkt SAP HANA (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1519468)
 
@@ -414,28 +436,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 26.11.2026
 - Bewerbungsfrist: 23.12.2026
-
-## [1515856 – Sachbearbeiter/in (m/w/d) für die EDV](https://www.interamt.de/koop/app/stelle?id=1515856)
-
-- Arbeitgeber: Verbandsgemeinde Asbach
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10
-- Ort: 53567 Asbach
-- Entfernung: 95 km
-- Dienstort: Hybrid
-- Eingestellt: 25.11.2026
-- Bewerbungsfrist: 31.12.2026
-
-## [1515706 – Sachbearbeiterinnen / Sachbearbeiter (w/m/d) im Referat T 33 IT-Sicherheits- und IT-Servicemanagement](https://www.interamt.de/koop/app/stelle?id=1515706)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: –
-- Entgelt: TVöD-Bund E 12
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 25.11.2026
-- Bewerbungsfrist: 21.12.2026
 
 ## [1514504 – Software Quality Engineer (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1514504)
 
