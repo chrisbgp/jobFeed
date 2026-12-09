@@ -1,12 +1,67 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-08T17:21:09.696Z
+Letzte Aktualisierung: 2026-12-09T19:29:08.187Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 77 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 80 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1520484 – Verfahrensbetreuer (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520484)
+
+- Arbeitgeber: Stadt Ratingen
+- Besoldung: –
+- Entgelt: TVöD-VKA E 10
+- Ort: 40878 Ratingen
+- Entfernung: 50 km
+- Dienstort: Hybrid
+- Eingestellt: 09.12.2026
+- Bewerbungsfrist: 30.12.2026
+
+## [1520460 – Software Asset Manager/Software Asset Managerin Schwerpunkt Vertragsmanagement (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1520460)
+
+- Arbeitgeber: Landschaftsverband Westfalen-Lippe
+- Besoldung: A12
+- Entgelt: TVöD-VKA E 12
+- Ort: 48145 Münster
+- Entfernung: 52 km
+- Dienstort: Hybrid
+- Eingestellt: 09.12.2026
+- Bewerbungsfrist: 04.01.2027
+
+## [1520455 – IT-Standortverantwortung (w/m/d) in der LWL-Klinik Lengerich](https://www.interamt.de/koop/app/stelle?id=1520455)
+
+- Arbeitgeber: Landschaftsverband Westfalen-Lippe
+- Besoldung: A11
+- Entgelt: TVöD-VKA E 9b - TVöD-VKA E 11
+- Ort: 49525 Lengerich
+- Entfernung: 80 km
+- Dienstort: Hybrid
+- Eingestellt: 09.12.2026
+- Bewerbungsfrist: 04.01.2027
+
+## [1520418 – IT-/OT Koordinator/in Infrastruktur und Informationssicherheit (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520418)
+
+- Arbeitgeber: Stadt Niederkassel
+- Besoldung: –
+- Entgelt: TVöD-VKA E 11
+- Ort: 53859 Niederkassel
+- Entfernung: 84 km
+- Dienstort: Hybrid
+- Eingestellt: 09.12.2026
+- Bewerbungsfrist: 13.01.2027
+
+## [1517882 – IT-Unterstützung Landtagswahl (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1517882)
+
+- Arbeitgeber: Stadt Münster
+- Besoldung: –
+- Entgelt: TVöD-VKA E 4
+- Ort: 48143 Münster
+- Entfernung: 52 km
+- Dienstort: Vor Ort
+- Eingestellt: 09.12.2026
+- Bewerbungsfrist: 20.12.2026
 
 ## [1520078 – Fachinformatik Application-Management DMS/ECM (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520078)
 
@@ -184,17 +239,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 02.12.2026
 - Bewerbungsfrist: 03.01.2027
 
-## [1517882 – IT-Unterstützung Landtagswahl (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1517882)
-
-- Arbeitgeber: Stadt Münster
-- Besoldung: –
-- Entgelt: TVöD-VKA E 4
-- Ort: 48143 Münster
-- Entfernung: 52 km
-- Dienstort: Vor Ort
-- Eingestellt: 02.12.2026
-- Bewerbungsfrist: 20.12.2026
-
 ## [1515743 – IT-Administratior/in (m/w/d) - Anwendersupport, Fachanwendungen und Systembetreuung](https://www.interamt.de/koop/app/stelle?id=1515743)
 
 - Arbeitgeber: Stadt Heiligenhaus
@@ -371,28 +415,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 27.11.2026
 - Bewerbungsfrist: 23.12.2026
 
-## [1516564 – Referentin/Referent (w/m/d) im Bereich Automotive Security](https://www.interamt.de/koop/app/stelle?id=1516564)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: –
-- Entgelt: TVöD-Bund E 13
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 26.11.2026
-- Bewerbungsfrist: 16.12.2026
-
-## [1516541 – IT-Großprojektmanagerinnen/ IT-Großprojektmanager (m/w/d) für den Bereich der Öffentlichen Sicherheit](https://www.interamt.de/koop/app/stelle?id=1516541)
-
-- Arbeitgeber: Bundesverwaltungsamt
-- Besoldung: –
-- Entgelt: TVöD-Bund E 13 - TVöD-Bund E 14
-- Ort: 50829 Köln
-- Entfernung: 73 km
-- Dienstort: Hybrid
-- Eingestellt: 26.11.2026
-- Bewerbungsfrist: 17.12.2026
-
 ## [1516348 – Referent/-in IT-Sicherheitsmanagement (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1516348)
 
 - Arbeitgeber: Bundesanstalt für Post und Telekommunikation Deutsche Bundespost
@@ -425,26 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 26.11.2026
 - Bewerbungsfrist: 03.01.2027
-
-## [1513603 – Sachbearbeiterin / Sachbearbeiter (w/m/d) Digitale Forensik/Elektrotechnik](https://www.interamt.de/koop/app/stelle?id=1513603)
-
-- Arbeitgeber: Landeskriminalamt NRW
-- Besoldung: –
-- Entgelt: TV-L E 12
-- Ort: 40221 Düsseldorf
-- Entfernung: 59 km
-- Dienstort: Hybrid
-- Eingestellt: 26.11.2026
-- Bewerbungsfrist: 23.12.2026
-
-## [1514504 – Software Quality Engineer (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1514504)
-
-- Arbeitgeber: GKV-Spitzenverband - Deutsche Verbindungsstelle Krankenversicherung - Ausland
-- Besoldung: –
-- Entgelt: TVöD-Bund E 12 - TVöD-Bund E 13
-- Ort: 53177 Bonn
-- Entfernung: 97 km
-- Dienstort: Hybrid
-- Eingestellt: 25.11.2026
-- Bewerbungsfrist: 16.12.2026
 

@@ -12,11 +12,81 @@
     ],
     "max_results": 40
   },
-  "generated_at": "2026-12-08T17:21:09.696Z",
-  "source_results": 77,
+  "generated_at": "2026-12-09T19:29:08.187Z",
+  "source_results": 80,
   "limited": true,
   "visible_results": 40,
   "jobs": [
+    {
+      "id": "1520484",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1520484",
+      "employer": "Stadt Ratingen",
+      "title": "Verfahrensbetreuer (m/w/d)",
+      "grade": "",
+      "pay": "TVöD-VKA E 10",
+      "location": "40878 Ratingen",
+      "distance": "50 km",
+      "workplace": "Hybrid",
+      "posted": "09.12.2026",
+      "deadline": "30.12.2026",
+      "row_text": "1520484 Stellenausschreibung öffnen | Stadt Ratingen | Verfahrensbetreuer (m/w/d) |  | TVöD-VKA E 10 | 40878 Ratingen | 50 km | Hybrid | 09.12.2026 | 30.12.2026"
+    },
+    {
+      "id": "1520460",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1520460",
+      "employer": "Landschaftsverband Westfalen-Lippe",
+      "title": "Software Asset Manager/Software Asset Managerin Schwerpunkt Vertragsmanagement (w/m/d)",
+      "grade": "A12",
+      "pay": "TVöD-VKA E 12",
+      "location": "48145 Münster",
+      "distance": "52 km",
+      "workplace": "Hybrid",
+      "posted": "09.12.2026",
+      "deadline": "04.01.2027",
+      "row_text": "1520460 Stellenausschreibung öffnen | Landschaftsverband Westfalen-Lippe | Software Asset Manager/Software Asset Managerin Schwerpunkt Vertragsmanagement (w/m/d) | A12 | TVöD-VKA E 12 | 48145 Münster | 52 km | Hybrid | 09.12.2026 | 04.01.2027"
+    },
+    {
+      "id": "1520455",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1520455",
+      "employer": "Landschaftsverband Westfalen-Lippe",
+      "title": "IT-Standortverantwortung (w/m/d) in der LWL-Klinik Lengerich",
+      "grade": "A11",
+      "pay": "TVöD-VKA E 9b - TVöD-VKA E 11",
+      "location": "49525 Lengerich",
+      "distance": "80 km",
+      "workplace": "Hybrid",
+      "posted": "09.12.2026",
+      "deadline": "04.01.2027",
+      "row_text": "1520455 Stellenausschreibung öffnen | Landschaftsverband Westfalen-Lippe | IT-Standortverantwortung (w/m/d) in der LWL-Klinik Lengerich | A11 | TVöD-VKA E 9b - TVöD-VKA E 11 | 49525 Lengerich | 80 km | Hybrid | 09.12.2026 | 04.01.2027"
+    },
+    {
+      "id": "1520418",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1520418",
+      "employer": "Stadt Niederkassel",
+      "title": "IT-/OT Koordinator/in Infrastruktur und Informationssicherheit (m/w/d)",
+      "grade": "",
+      "pay": "TVöD-VKA E 11",
+      "location": "53859 Niederkassel",
+      "distance": "84 km",
+      "workplace": "Hybrid",
+      "posted": "09.12.2026",
+      "deadline": "13.01.2027",
+      "row_text": "1520418 Stellenausschreibung öffnen | Stadt Niederkassel | IT-/OT Koordinator/in Infrastruktur und Informationssicherheit (m/w/d) |  | TVöD-VKA E 11 | 53859 Niederkassel | 84 km | Hybrid | 09.12.2026 | 13.01.2027"
+    },
+    {
+      "id": "1517882",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1517882",
+      "employer": "Stadt Münster",
+      "title": "IT-Unterstützung Landtagswahl (m/w/d)",
+      "grade": "",
+      "pay": "TVöD-VKA E 4",
+      "location": "48143 Münster",
+      "distance": "52 km",
+      "workplace": "Vor Ort",
+      "posted": "09.12.2026",
+      "deadline": "20.12.2026",
+      "row_text": "1517882 Stellenausschreibung öffnen | Stadt Münster | IT-Unterstützung Landtagswahl (m/w/d) |  | TVöD-VKA E 4 | 48143 Münster | 52 km | Vor Ort | 09.12.2026 | 20.12.2026"
+    },
     {
       "id": "1520078",
       "url": "https://www.interamt.de/koop/app/stelle?id=1520078",
@@ -240,20 +310,6 @@
       "posted": "02.12.2026",
       "deadline": "03.01.2027",
       "row_text": "1517934 Stellenausschreibung öffnen | Kreisstadt Mettmann | Koordinator_in Schul-IT & Digitalisierung (m/w/d) Schulverwaltung |  | TVöD-VKA E 9b | 40822 Mettmann | 45 km | Hybrid | 02.12.2026 | 03.01.2027"
-    },
-    {
-      "id": "1517882",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1517882",
-      "employer": "Stadt Münster",
-      "title": "IT-Unterstützung Landtagswahl (m/w/d)",
-      "grade": "",
-      "pay": "TVöD-VKA E 4",
-      "location": "48143 Münster",
-      "distance": "52 km",
-      "workplace": "Vor Ort",
-      "posted": "02.12.2026",
-      "deadline": "20.12.2026",
-      "row_text": "1517882 Stellenausschreibung öffnen | Stadt Münster | IT-Unterstützung Landtagswahl (m/w/d) |  | TVöD-VKA E 4 | 48143 Münster | 52 km | Vor Ort | 02.12.2026 | 20.12.2026"
     },
     {
       "id": "1515743",
@@ -480,34 +536,6 @@
       "row_text": "1179842 Stellenausschreibung öffnen | Zweckverband KAAW | Anwendungsbetreuer/in (m/w/d) für kommunale Fachverfahren |  | TVöD-V E 9c - TVöD-V E 11 | 49477 Ibbenbüren | 87 km | Hybrid | 27.11.2026 | 23.12.2026"
     },
     {
-      "id": "1516564",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1516564",
-      "employer": "Bundesamt für Sicherheit in der Informationstechnik",
-      "title": "Referentin/Referent (w/m/d) im Bereich Automotive Security",
-      "grade": "",
-      "pay": "TVöD-Bund E 13",
-      "location": "53175 Bonn",
-      "distance": "94 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "16.12.2026",
-      "row_text": "1516564 Stellenausschreibung öffnen | Bundesamt für Sicherheit in der Informationstechnik | Referentin/Referent (w/m/d) im Bereich Automotive Security |  | TVöD-Bund E 13 | 53175 Bonn | 94 km | Hybrid | 26.11.2026 | 16.12.2026"
-    },
-    {
-      "id": "1516541",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1516541",
-      "employer": "Bundesverwaltungsamt",
-      "title": "IT-Großprojektmanagerinnen/ IT-Großprojektmanager (m/w/d) für den Bereich der Öffentlichen Sicherheit",
-      "grade": "",
-      "pay": "TVöD-Bund E 13 - TVöD-Bund E 14",
-      "location": "50829 Köln",
-      "distance": "73 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "17.12.2026",
-      "row_text": "1516541 Stellenausschreibung öffnen | Bundesverwaltungsamt | IT-Großprojektmanagerinnen/ IT-Großprojektmanager (m/w/d) für den Bereich der Öffentlichen Sicherheit |  | TVöD-Bund E 13 - TVöD-Bund E 14 | 50829 Köln | 73 km | Hybrid | 26.11.2026 | 17.12.2026"
-    },
-    {
       "id": "1516348",
       "url": "https://www.interamt.de/koop/app/stelle?id=1516348",
       "employer": "Bundesanstalt für Post und Telekommunikation Deutsche Bundespost",
@@ -548,34 +576,6 @@
       "posted": "26.11.2026",
       "deadline": "03.01.2027",
       "row_text": "1516335 Stellenausschreibung öffnen | Bundesministerium für Gesundheit | eine Referatsleiterin / einen Referatsleiter (w / m / d) - Bonn | A16 | TVöD-Bund E 15Ü | 53123 Bonn | 94 km | Hybrid | 26.11.2026 | 03.01.2027"
-    },
-    {
-      "id": "1513603",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1513603",
-      "employer": "Landeskriminalamt NRW",
-      "title": "Sachbearbeiterin / Sachbearbeiter (w/m/d) Digitale Forensik/Elektrotechnik",
-      "grade": "",
-      "pay": "TV-L E 12",
-      "location": "40221 Düsseldorf",
-      "distance": "59 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "23.12.2026",
-      "row_text": "1513603 Stellenausschreibung öffnen | Landeskriminalamt NRW | Sachbearbeiterin / Sachbearbeiter (w/m/d) Digitale Forensik/Elektrotechnik |  | TV-L E 12 | 40221 Düsseldorf | 59 km | Hybrid | 26.11.2026 | 23.12.2026"
-    },
-    {
-      "id": "1514504",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1514504",
-      "employer": "GKV-Spitzenverband - Deutsche Verbindungsstelle Krankenversicherung - Ausland",
-      "title": "Software Quality Engineer (w/m/d)",
-      "grade": "",
-      "pay": "TVöD-Bund E 12 - TVöD-Bund E 13",
-      "location": "53177 Bonn",
-      "distance": "97 km",
-      "workplace": "Hybrid",
-      "posted": "25.11.2026",
-      "deadline": "16.12.2026",
-      "row_text": "1514504 Stellenausschreibung öffnen | GKV-Spitzenverband - Deutsche Verbindungsstelle Krankenversicherung - Ausland | Software Quality Engineer (w/m/d) |  | TVöD-Bund E 12 - TVöD-Bund E 13 | 53177 Bonn | 97 km | Hybrid | 25.11.2026 | 16.12.2026"
     }
   ]
 }
