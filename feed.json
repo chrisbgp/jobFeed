@@ -12,11 +12,53 @@
     ],
     "max_results": 40
   },
-  "generated_at": "2026-12-09T19:29:08.187Z",
-  "source_results": 80,
+  "generated_at": "2026-12-10T21:26:17.816Z",
+  "source_results": 81,
   "limited": true,
   "visible_results": 40,
   "jobs": [
+    {
+      "id": "1521262",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1521262",
+      "employer": "Universitätsstadt Siegen",
+      "title": "Anwendungsbetreuerin / Anwendungsbetreuer (m/w/d)",
+      "grade": "",
+      "pay": "TVöD-Bund E 10",
+      "location": "57072 Siegen",
+      "distance": "82 km",
+      "workplace": "Vor Ort",
+      "posted": "10.12.2026",
+      "deadline": "04.01.2027",
+      "row_text": "1521262 Stellenausschreibung öffnen | Universitätsstadt Siegen | Anwendungsbetreuerin / Anwendungsbetreuer (m/w/d) |  | TVöD-Bund E 10 | 57072 Siegen | 82 km | Vor Ort | 10.12.2026 | 04.01.2027"
+    },
+    {
+      "id": "1521069",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1521069",
+      "employer": "Bundesanstalt für Finanzdienstleistungsaufsicht",
+      "title": "Senior-Spezialist*in zur Betreuung von Standardapplikationen (w/m/d) für den Bereich Standardsoftware und -plattformen",
+      "grade": "A13h - A14",
+      "pay": "TVöD-Bund E 13",
+      "location": "53117 Bonn",
+      "distance": "91 km",
+      "workplace": "Hybrid",
+      "posted": "10.12.2026",
+      "deadline": "07.01.2027",
+      "row_text": "1521069 Stellenausschreibung öffnen | Bundesanstalt für Finanzdienstleistungsaufsicht | Senior-Spezialist*in zur Betreuung von Standardapplikationen (w/m/d) für den Bereich Standardsoftware und -plattformen | A13h - A14 | TVöD-Bund E 13 | 53117 Bonn | 91 km | Hybrid | 10.12.2026 | 07.01.2027"
+    },
+    {
+      "id": "1520817",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1520817",
+      "employer": "Westfälische Hochschule Gelsenkirchen Bocholt Recklinghausen",
+      "title": "Mitarbeiter/in in Technik und Verwaltung (w/m/d) als Informationssicherheitsmanager/in",
+      "grade": "",
+      "pay": "TV-L E 13",
+      "location": "45897 Gelsenkirchen",
+      "distance": "30 km",
+      "workplace": "Hybrid",
+      "posted": "10.12.2026",
+      "deadline": "17.01.2027",
+      "row_text": "1520817 Stellenausschreibung öffnen | Westfälische Hochschule Gelsenkirchen Bocholt Recklinghausen | Mitarbeiter/in in Technik und Verwaltung (w/m/d) als Informationssicherheitsmanager/in |  | TV-L E 13 | 45897 Gelsenkirchen | 30 km | Hybrid | 10.12.2026 | 17.01.2027"
+    },
     {
       "id": "1520484",
       "url": "https://www.interamt.de/koop/app/stelle?id=1520484",
@@ -534,48 +576,6 @@
       "posted": "27.11.2026",
       "deadline": "23.12.2026",
       "row_text": "1179842 Stellenausschreibung öffnen | Zweckverband KAAW | Anwendungsbetreuer/in (m/w/d) für kommunale Fachverfahren |  | TVöD-V E 9c - TVöD-V E 11 | 49477 Ibbenbüren | 87 km | Hybrid | 27.11.2026 | 23.12.2026"
-    },
-    {
-      "id": "1516348",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1516348",
-      "employer": "Bundesanstalt für Post und Telekommunikation Deutsche Bundespost",
-      "title": "Referent/-in IT-Sicherheitsmanagement (w/m/d)",
-      "grade": "A13h - A14",
-      "pay": "Uni / Master",
-      "location": "53175 Bonn",
-      "distance": "95 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "24.12.2026",
-      "row_text": "1516348 Stellenausschreibung öffnen | Bundesanstalt für Post und Telekommunikation Deutsche Bundespost | Referent/-in IT-Sicherheitsmanagement (w/m/d) | A13h - A14 | Uni / Master | 53175 Bonn | 95 km | Hybrid | 26.11.2026 | 24.12.2026"
-    },
-    {
-      "id": "1516346",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1516346",
-      "employer": "Bundesanstalt für Finanzdienstleistungsaufsicht",
-      "title": "AI Engineer (w/m/d) für den Bereich Künstliche Intelligenz, Datenbanken und -analyse",
-      "grade": "A13h - A14",
-      "pay": "TVöD-Bund E 13",
-      "location": "53117 Bonn",
-      "distance": "91 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "17.12.2026",
-      "row_text": "1516346 Stellenausschreibung öffnen | Bundesanstalt für Finanzdienstleistungsaufsicht | AI Engineer (w/m/d) für den Bereich Künstliche Intelligenz, Datenbanken und -analyse | A13h - A14 | TVöD-Bund E 13 | 53117 Bonn | 91 km | Hybrid | 26.11.2026 | 17.12.2026"
-    },
-    {
-      "id": "1516335",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1516335",
-      "employer": "Bundesministerium für Gesundheit",
-      "title": "eine Referatsleiterin / einen Referatsleiter (w / m / d) - Bonn",
-      "grade": "A16",
-      "pay": "TVöD-Bund E 15Ü",
-      "location": "53123 Bonn",
-      "distance": "94 km",
-      "workplace": "Hybrid",
-      "posted": "26.11.2026",
-      "deadline": "03.01.2027",
-      "row_text": "1516335 Stellenausschreibung öffnen | Bundesministerium für Gesundheit | eine Referatsleiterin / einen Referatsleiter (w / m / d) - Bonn | A16 | TVöD-Bund E 15Ü | 53123 Bonn | 94 km | Hybrid | 26.11.2026 | 03.01.2027"
     }
   ]
 }

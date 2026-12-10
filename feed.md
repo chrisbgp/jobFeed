@@ -1,12 +1,45 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-09T19:29:08.187Z
+Letzte Aktualisierung: 2026-12-10T21:26:17.816Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 80 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 81 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1521262 – Anwendungsbetreuerin / Anwendungsbetreuer (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1521262)
+
+- Arbeitgeber: Universitätsstadt Siegen
+- Besoldung: –
+- Entgelt: TVöD-Bund E 10
+- Ort: 57072 Siegen
+- Entfernung: 82 km
+- Dienstort: Vor Ort
+- Eingestellt: 10.12.2026
+- Bewerbungsfrist: 04.01.2027
+
+## [1521069 – Senior-Spezialist\*in zur Betreuung von Standardapplikationen (w/m/d) für den Bereich Standardsoftware und -plattformen](https://www.interamt.de/koop/app/stelle?id=1521069)
+
+- Arbeitgeber: Bundesanstalt für Finanzdienstleistungsaufsicht
+- Besoldung: A13h - A14
+- Entgelt: TVöD-Bund E 13
+- Ort: 53117 Bonn
+- Entfernung: 91 km
+- Dienstort: Hybrid
+- Eingestellt: 10.12.2026
+- Bewerbungsfrist: 07.01.2027
+
+## [1520817 – Mitarbeiter/in in Technik und Verwaltung (w/m/d) als Informationssicherheitsmanager/in](https://www.interamt.de/koop/app/stelle?id=1520817)
+
+- Arbeitgeber: Westfälische Hochschule Gelsenkirchen Bocholt Recklinghausen
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 45897 Gelsenkirchen
+- Entfernung: 30 km
+- Dienstort: Hybrid
+- Eingestellt: 10.12.2026
+- Bewerbungsfrist: 17.01.2027
 
 ## [1520484 – Verfahrensbetreuer (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520484)
 
@@ -414,37 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 27.11.2026
 - Bewerbungsfrist: 23.12.2026
-
-## [1516348 – Referent/-in IT-Sicherheitsmanagement (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1516348)
-
-- Arbeitgeber: Bundesanstalt für Post und Telekommunikation Deutsche Bundespost
-- Besoldung: A13h - A14
-- Entgelt: Uni / Master
-- Ort: 53175 Bonn
-- Entfernung: 95 km
-- Dienstort: Hybrid
-- Eingestellt: 26.11.2026
-- Bewerbungsfrist: 24.12.2026
-
-## [1516346 – AI Engineer (w/m/d) für den Bereich Künstliche Intelligenz, Datenbanken und -analyse](https://www.interamt.de/koop/app/stelle?id=1516346)
-
-- Arbeitgeber: Bundesanstalt für Finanzdienstleistungsaufsicht
-- Besoldung: A13h - A14
-- Entgelt: TVöD-Bund E 13
-- Ort: 53117 Bonn
-- Entfernung: 91 km
-- Dienstort: Hybrid
-- Eingestellt: 26.11.2026
-- Bewerbungsfrist: 17.12.2026
-
-## [1516335 – eine Referatsleiterin / einen Referatsleiter (w / m / d) - Bonn](https://www.interamt.de/koop/app/stelle?id=1516335)
-
-- Arbeitgeber: Bundesministerium für Gesundheit
-- Besoldung: A16
-- Entgelt: TVöD-Bund E 15Ü
-- Ort: 53123 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 26.11.2026
-- Bewerbungsfrist: 03.01.2027
 
