@@ -1,10 +1,10 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-11T22:28:16.163Z
+Letzte Aktualisierung: 2026-12-12T21:05:21.843Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 86 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 84 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
 
