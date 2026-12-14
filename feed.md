@@ -1,12 +1,67 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-13T20:25:56.961Z
+Letzte Aktualisierung: 2026-12-14T23:31:58.617Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 82 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 84 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1522062 – IT-Architekt\*in Meldewesen (w/m/d) für die Massendatenverarbeitung und das Meldewesen](https://www.interamt.de/koop/app/stelle?id=1522062)
+
+- Arbeitgeber: Bundesanstalt für Finanzdienstleistungsaufsicht
+- Besoldung: A13h - A14
+- Entgelt: TVöD-Bund E 13
+- Ort: 53117 Bonn
+- Entfernung: 91 km
+- Dienstort: Hybrid
+- Eingestellt: 14.12.2026
+- Bewerbungsfrist: 04.01.2027
+
+## [1521924 – Referentin/Referent (w/m/d) im Referat KRITIS-Sektoren Energie und Siedlungsabfallentsorgung](https://www.interamt.de/koop/app/stelle?id=1521924)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: A13h
+- Entgelt: TVöD-Bund E 13
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 14.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1521899 – Sachbearbeitung Information & Kommunikation (m/w/d) i. V. m. Einsatzführungsdienst](https://www.interamt.de/koop/app/stelle?id=1521899)
+
+- Arbeitgeber: Stadt Langenfeld
+- Besoldung: A10
+- Entgelt: –
+- Ort: 40764 Langenfeld (Rhld.)
+- Entfernung: 57 km
+- Dienstort: Vor Ort
+- Eingestellt: 14.12.2026
+- Bewerbungsfrist: 08.01.2027
+
+## [1521885 – Fachinformatiker/-in (m/w/d) für die Anwendungsentwicklung](https://www.interamt.de/koop/app/stelle?id=1521885)
+
+- Arbeitgeber: Bundesamt für Verfassungsschutz
+- Besoldung: A8
+- Entgelt: TVöD-Bund E 9a
+- Ort: 50765 Köln
+- Entfernung: 68 km
+- Dienstort: Vor Ort
+- Eingestellt: 14.12.2026
+- Bewerbungsfrist: 25.01.2027
+
+## [1512402 – IT-Administratorin/IT-Administrator - Mobile Device Management (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1512402)
+
+- Arbeitgeber: Bundesanstalt für Immobilienaufgaben
+- Besoldung: –
+- Entgelt: TVöD-Bund E 10
+- Ort: 53119 Bonn
+- Entfernung: 91 km
+- Dienstort: Hybrid
+- Eingestellt: 14.12.2026
+- Bewerbungsfrist: 03.01.2027
 
 ## [1521692 – System Engineer (w/m/d)im Referat Systemarchitektur und Betriebsplattformen (C23)](https://www.interamt.de/koop/app/stelle?id=1521692)
 
@@ -50,7 +105,7 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Entfernung: 94 km
 - Dienstort: Hybrid
 - Eingestellt: 11.12.2026
-- Bewerbungsfrist: 07.01.2027
+- Bewerbungsfrist: 17.01.2027
 
 ## [1521632 – IT Provider Managerin / IT Provider Manager (w/m/d) im Referat T 31 -IT-Strategie und IT-Planung-](https://www.interamt.de/koop/app/stelle?id=1521632)
 
@@ -392,59 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 01.12.2026
 - Bewerbungsfrist: 31.12.2026
-
-## [1517183 – IT-Business Analyst\*in Anforderungsmanagement](https://www.interamt.de/koop/app/stelle?id=1517183)
-
-- Arbeitgeber: Deutsche Forschungsgemeinschaft e. V.
-- Besoldung: –
-- Entgelt: TVöD-Bund E 11
-- Ort: 53175 Bonn
-- Entfernung: 93 km
-- Dienstort: Hybrid
-- Eingestellt: 30.11.2026
-- Bewerbungsfrist: 21.12.2026
-
-## [1517102 – INFORMATIKER\*IN / IT-INGENIEUR\*IN / ENGINEER KONTAKTSTELLE HIGH PERFORMANCE CLUSTER HOCHSCHULE.DIGITAL NIEDERSACHSEN](https://www.interamt.de/koop/app/stelle?id=1517102)
-
-- Arbeitgeber: Hochschule Osnabrück
-- Besoldung: –
-- Entgelt: TV-L E 13
-- Ort: 49076 Osnabrück
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 30.11.2026
-- Bewerbungsfrist: 31.12.2026
-
-## [1517091 – Regierungsbeschäftigte/r als Sachbearbeitung für den Bereich IUK-Ermittlungen (Cybercrime)](https://www.interamt.de/koop/app/stelle?id=1517091)
-
-- Arbeitgeber: Kreispolizeibehörde Unna
-- Besoldung: –
-- Entgelt: TV-L E 11
-- Ort: 59423 Unna
-- Entfernung: 16 km
-- Dienstort: Hybrid
-- Eingestellt: 30.11.2026
-- Bewerbungsfrist: 25.12.2026
-
-## [1516545 – Referentin/Referenten (w/m/d) Digitalisierung Bau](https://www.interamt.de/koop/app/stelle?id=1516545)
-
-- Arbeitgeber: Bundesamt für Bauwesen und Raumordnung
-- Besoldung: –
-- Entgelt: TVöD-Bund E 13
-- Ort: 53179 Bonn
-- Entfernung: 95 km
-- Dienstort: Hybrid
-- Eingestellt: 30.11.2026
-- Bewerbungsfrist: 20.12.2026
-
-## [1515519 – Fachinformatiker/in (m/w/d) für die Datenforensik in der Zentralen Ausländerbehörde](https://www.interamt.de/koop/app/stelle?id=1515519)
-
-- Arbeitgeber: Kreis Coesfeld
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10
-- Ort: 48653 Coesfeld
-- Entfernung: 53 km
-- Dienstort: Hybrid
-- Eingestellt: 30.11.2026
-- Bewerbungsfrist: 03.01.2027
 
