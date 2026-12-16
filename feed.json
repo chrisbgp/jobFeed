@@ -12,11 +12,39 @@
     ],
     "max_results": 40
   },
-  "generated_at": "2026-12-14T23:31:58.617Z",
-  "source_results": 84,
+  "generated_at": "2026-12-16T01:36:40.693Z",
+  "source_results": 81,
   "limited": true,
   "visible_results": 40,
   "jobs": [
+    {
+      "id": "1522503",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1522503",
+      "employer": "Bundesamt für Sicherheit in der Informationstechnik",
+      "title": "Referentin/Referent (w/m/d) im Referat W23/ Fachbereich Cybersicherheit bei Unternehmen",
+      "grade": "",
+      "pay": "TVöD-Bund E 13",
+      "location": "53175 Bonn",
+      "distance": "94 km",
+      "workplace": "Hybrid",
+      "posted": "16.12.2026",
+      "deadline": "06.01.2027",
+      "row_text": "1522503 Stellenausschreibung öffnen | Bundesamt für Sicherheit in der Informationstechnik | Referentin/Referent (w/m/d) im Referat W23/ Fachbereich Cybersicherheit bei Unternehmen |  | TVöD-Bund E 13 | 53175 Bonn | 94 km | Hybrid | 16.12.2026 | 06.01.2027"
+    },
+    {
+      "id": "1522700",
+      "url": "https://www.interamt.de/koop/app/stelle?id=1522700",
+      "employer": "Deutsche Rentenversicherung Nord Ost West Informationstechnik GmbH",
+      "title": "Digitalisierungsberater (w/m/d)",
+      "grade": "",
+      "pay": "TV-TgDRV-Beschaeftigte E11 - TV-TgDRV-Beschaeftigte E12",
+      "location": "48147 Münster",
+      "distance": "52 km",
+      "workplace": "Hybrid",
+      "posted": "15.12.2026",
+      "deadline": "10.01.2027",
+      "row_text": "1522700 Stellenausschreibung öffnen | Deutsche Rentenversicherung Nord Ost West Informationstechnik GmbH | Digitalisierungsberater (w/m/d) |  | TV-TgDRV-Beschaeftigte E11 - TV-TgDRV-Beschaeftigte E12 | 48147 Münster | 52 km | Hybrid | 15.12.2026 | 10.01.2027"
+    },
     {
       "id": "1522062",
       "url": "https://www.interamt.de/koop/app/stelle?id=1522062",
@@ -522,20 +550,6 @@
       "row_text": "1515743 Stellenausschreibung öffnen | Stadt Heiligenhaus | IT-Administratior/in (m/w/d) - Anwendersupport, Fachanwendungen und Systembetreuung |  | TVöD-VKA E 9b | 42579 Heiligenhaus | 41 km | Hybrid | 02.12.2026 | 03.01.2027"
     },
     {
-      "id": "1517464",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1517464",
-      "employer": "Bundesverwaltungsamt",
-      "title": "IT-Projektleitung (m/w/d) im Bereich der Öffentlichen Sicherheit",
-      "grade": "A13h - A14",
-      "pay": "TVöD-Bund E 13",
-      "location": "50829 Köln",
-      "distance": "73 km",
-      "workplace": "Hybrid",
-      "posted": "01.12.2026",
-      "deadline": "22.12.2026",
-      "row_text": "1517464 Stellenausschreibung öffnen | Bundesverwaltungsamt | IT-Projektleitung (m/w/d) im Bereich der Öffentlichen Sicherheit | A13h - A14 | TVöD-Bund E 13 | 50829 Köln | 73 km | Hybrid | 01.12.2026 | 22.12.2026"
-    },
-    {
       "id": "1516254",
       "url": "https://www.interamt.de/koop/app/stelle?id=1516254",
       "employer": "Auswärtiges Amt",
@@ -548,20 +562,6 @@
       "posted": "01.12.2026",
       "deadline": "03.01.2027",
       "row_text": "1516254 Stellenausschreibung öffnen | Auswärtiges Amt | Sachbearbeiterin oder Sachbearbeiter (m/w/d) für IT-Infrastruktur | A11 | TVöD-Bund E 11 | 53113 Bonn | 93 km | Hybrid | 01.12.2026 | 03.01.2027"
-    },
-    {
-      "id": "1515855",
-      "url": "https://www.interamt.de/koop/app/stelle?id=1515855",
-      "employer": "Bundesamt für Strahlenschutz",
-      "title": "Bürosachbearbeiter*in (m/w/d)",
-      "grade": "A8",
-      "pay": "TVöD-Bund E 8",
-      "location": "53175 Bonn",
-      "distance": "93 km",
-      "workplace": "Hybrid",
-      "posted": "01.12.2026",
-      "deadline": "03.01.2027",
-      "row_text": "1515855 Stellenausschreibung öffnen | Bundesamt für Strahlenschutz | Bürosachbearbeiter*in (m/w/d) | A8 | TVöD-Bund E 8 | 53175 Bonn | 93 km | Hybrid | 01.12.2026 | 03.01.2027"
     },
     {
       "id": "1399796",

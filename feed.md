@@ -1,12 +1,34 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-14T23:31:58.617Z
+Letzte Aktualisierung: 2026-12-16T01:36:40.693Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 84 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 81 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1522503 – Referentin/Referent (w/m/d) im Referat W23/ Fachbereich Cybersicherheit bei Unternehmen](https://www.interamt.de/koop/app/stelle?id=1522503)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: –
+- Entgelt: TVöD-Bund E 13
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 16.12.2026
+- Bewerbungsfrist: 06.01.2027
+
+## [1522700 – Digitalisierungsberater (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1522700)
+
+- Arbeitgeber: Deutsche Rentenversicherung Nord Ost West Informationstechnik GmbH
+- Besoldung: –
+- Entgelt: TV-TgDRV-Beschaeftigte E11 - TV-TgDRV-Beschaeftigte E12
+- Ort: 48147 Münster
+- Entfernung: 52 km
+- Dienstort: Hybrid
+- Eingestellt: 15.12.2026
+- Bewerbungsfrist: 10.01.2027
 
 ## [1522062 – IT-Architekt\*in Meldewesen (w/m/d) für die Massendatenverarbeitung und das Meldewesen](https://www.interamt.de/koop/app/stelle?id=1522062)
 
@@ -404,34 +426,12 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 02.12.2026
 - Bewerbungsfrist: 03.01.2027
 
-## [1517464 – IT-Projektleitung (m/w/d) im Bereich der Öffentlichen Sicherheit](https://www.interamt.de/koop/app/stelle?id=1517464)
-
-- Arbeitgeber: Bundesverwaltungsamt
-- Besoldung: A13h - A14
-- Entgelt: TVöD-Bund E 13
-- Ort: 50829 Köln
-- Entfernung: 73 km
-- Dienstort: Hybrid
-- Eingestellt: 01.12.2026
-- Bewerbungsfrist: 22.12.2026
-
 ## [1516254 – Sachbearbeiterin oder Sachbearbeiter (m/w/d) für IT-Infrastruktur](https://www.interamt.de/koop/app/stelle?id=1516254)
 
 - Arbeitgeber: Auswärtiges Amt
 - Besoldung: A11
 - Entgelt: TVöD-Bund E 11
 - Ort: 53113 Bonn
-- Entfernung: 93 km
-- Dienstort: Hybrid
-- Eingestellt: 01.12.2026
-- Bewerbungsfrist: 03.01.2027
-
-## [1515855 – Bürosachbearbeiter\*in (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1515855)
-
-- Arbeitgeber: Bundesamt für Strahlenschutz
-- Besoldung: A8
-- Entgelt: TVöD-Bund E 8
-- Ort: 53175 Bonn
 - Entfernung: 93 km
 - Dienstort: Hybrid
 - Eingestellt: 01.12.2026
