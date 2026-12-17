@@ -1,12 +1,67 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-16T16:20:36.310Z
+Letzte Aktualisierung: 2026-12-17T11:57:33.501Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 91 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 90 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1523841 – Prüferin / Prüfer (w/m/d) im Bereich Informationssicherheitsmanagementsysteme](https://www.interamt.de/koop/app/stelle?id=1523841)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: A11
+- Entgelt: TVöD-Bund E 11
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 17.12.2026
+- Bewerbungsfrist: 06.01.2027
+
+## [1523834 – Volljuristin/Volljuristen (m/w/d) als Referatsleitung für IT-Haushalt und IT-Vergabe - Köln](https://www.interamt.de/koop/app/stelle?id=1523834)
+
+- Arbeitgeber: Bundesamt für Verfassungsschutz
+- Besoldung: A15
+- Entgelt: TVöD-Bund E 15
+- Ort: 50765 Köln
+- Entfernung: 68 km
+- Dienstort: Vor Ort
+- Eingestellt: 17.12.2026
+- Bewerbungsfrist: baldmöglichst
+
+## [1523756 – Sachbearbeiterinnen / Sachbearbeiter (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1523756)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: A11
+- Entgelt: TVöD-Bund E 11
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 17.12.2026
+- Bewerbungsfrist: 12.01.2027
+
+## [1523564 – SAP-Basis-Administrator\*in (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1523564)
+
+- Arbeitgeber: Fernuniversität in Hagen
+- Besoldung: –
+- Entgelt: TV-L E 10 - TV-L E 11
+- Ort: 58097 Hagen
+- Entfernung: 16 km
+- Dienstort: Hybrid
+- Eingestellt: 17.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1523509 – Referentin/Referent (w/m/d) im Referat KRITIS-Sektoren Energie und Siedlungsabfallentsorgung](https://www.interamt.de/koop/app/stelle?id=1523509)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: –
+- Entgelt: TVöD-Bund E 13
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 17.12.2026
+- Bewerbungsfrist: 14.01.2027
 
 ## [1523275 – IT-Administrator\*in (IT-Infrastruktur) (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1523275)
 
@@ -382,17 +437,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 08.12.2026
 - Bewerbungsfrist: 24.01.2027
 
-## [1519468 – Datenbankadministrator/-in – Schwerpunkt SAP HANA (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1519468)
-
-- Arbeitgeber: ITK Rheinland
-- Besoldung: –
-- Entgelt: TVöD-VKA E 9a - TVöD-VKA E 11
-- Ort: 41460 Neuss
-- Entfernung: 64 km
-- Dienstort: Hybrid
-- Eingestellt: 07.12.2026
-- Bewerbungsfrist: 07.01.2027
-
 ## [1519467 – Systemadministrator/in (m/w/d) Netzwerk](https://www.interamt.de/koop/app/stelle?id=1519467)
 
 - Arbeitgeber: Stadt Krefeld
@@ -402,49 +446,5 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Entfernung: 68 km
 - Dienstort: Hybrid
 - Eingestellt: 07.12.2026
-- Bewerbungsfrist: 03.01.2027
-
-## [1519316 – Sachbearbeitung E-Government (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1519316)
-
-- Arbeitgeber: Stadt Ennepetal
-- Besoldung: –
-- Entgelt: TVöD-VKA E 9a
-- Ort: 58256 Ennepetal
-- Entfernung: 25 km
-- Dienstort: Hybrid
-- Eingestellt: 07.12.2026
-- Bewerbungsfrist: 03.01.2027
-
-## [1517914 – Koordinatorin/Koordinator (m/w/d) Digitale Innovation, KI und Automatisierung](https://www.interamt.de/koop/app/stelle?id=1517914)
-
-- Arbeitgeber: Stadt Gummersbach
-- Besoldung: A12
-- Entgelt: TVöD-VKA E 11
-- Ort: 51643 Gummersbach
-- Entfernung: 55 km
-- Dienstort: Hybrid
-- Eingestellt: 07.12.2026
-- Bewerbungsfrist: 03.01.2027
-
-## [1512995 – IT-Produktbetreuung - Schwerpunkt Standardanwendungen (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1512995)
-
-- Arbeitgeber: Bundesanstalt für Immobilienaufgaben
-- Besoldung: –
-- Entgelt: TVöD-Bund E 12
-- Ort: 53119 Bonn
-- Entfernung: 91 km
-- Dienstort: Hybrid
-- Eingestellt: 07.12.2026
-- Bewerbungsfrist: 03.01.2027
-
-## [1518832 – System Engineers - Netzwerk & Infrastrukturdienste (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1518832)
-
-- Arbeitgeber: Hochschule Ruhr West
-- Besoldung: –
-- Entgelt: TV-L E 11
-- Ort: 45479 Mülheim an der Ruhr
-- Entfernung: 43 km
-- Dienstort: Hybrid
-- Eingestellt: 04.12.2026
 - Bewerbungsfrist: 03.01.2027
 
