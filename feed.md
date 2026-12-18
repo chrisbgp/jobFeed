@@ -1,12 +1,89 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-17T11:57:33.501Z
+Letzte Aktualisierung: 2026-12-18T11:39:05.337Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 90 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 96 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1524515 – Referentin bzw. Referent (m/w/d) für den Bereich Digitalisierung, Elektronische Verwaltungsarbeit](https://www.interamt.de/koop/app/stelle?id=1524515)
+
+- Arbeitgeber: Bundesamt für Justiz
+- Besoldung: A13h - A14
+- Entgelt: TVöD-Bund E 13
+- Ort: 53113 Bonn
+- Entfernung: 93 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 11.01.2027
+
+## [1524427 – IT-Security Specialist (w/m/d) für Regierungsnetze](https://www.interamt.de/koop/app/stelle?id=1524427)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: A11
+- Entgelt: TVöD-Bund E 11
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 11.01.2027
+
+## [1524382 – IT-Referentin bzw. IT-Referent (m/w/d) im Präsidialbüro](https://www.interamt.de/koop/app/stelle?id=1524382)
+
+- Arbeitgeber: Bundesamt für Justiz
+- Besoldung: A13h - A14
+- Entgelt: TVöD-Bund E 13
+- Ort: 53113 Bonn
+- Entfernung: 93 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 12.01.2027
+
+## [1524327 – Referentin/Referent (w/m/d) im Bereich CERT-Bund](https://www.interamt.de/koop/app/stelle?id=1524327)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: A13h
+- Entgelt: TVöD-Bund E 13
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 15.01.2027
+
+## [1524299 – Systemadministrator (m/w/d) Netzwerk](https://www.interamt.de/koop/app/stelle?id=1524299)
+
+- Arbeitgeber: Kolpingstadt Kerpen
+- Besoldung: A10
+- Entgelt: TVöD-VKA E 9c
+- Ort: 50171 Kerpen
+- Entfernung: 90 km
+- Dienstort: Vor Ort
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 14.01.2027
+
+## [1517889 – Spezialistin / Spezialist (m/w/d) für Recruiting im Geschäftsbereich Statistik](https://www.interamt.de/koop/app/stelle?id=1517889)
+
+- Arbeitgeber: Landesbetrieb Information und Technik NRW
+- Besoldung: –
+- Entgelt: TV-L E 11
+- Ort: 40476 Düsseldorf
+- Entfernung: 56 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1524124 – Mehrere IT-Sicherheitsexpertinnen / IT-Sicherheitsexperten (w/m/d) für digitale Identitäten](https://www.interamt.de/koop/app/stelle?id=1524124)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: –
+- Entgelt: TVöD-Bund E 13
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 17.12.2026
+- Bewerbungsfrist: 13.01.2027
 
 ## [1523841 – Prüferin / Prüfer (w/m/d) im Bereich Informationssicherheitsmanagementsysteme](https://www.interamt.de/koop/app/stelle?id=1523841)
 
@@ -28,7 +105,7 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Entfernung: 68 km
 - Dienstort: Vor Ort
 - Eingestellt: 17.12.2026
-- Bewerbungsfrist: baldmöglichst
+- Bewerbungsfrist: 21.01.2027
 
 ## [1523756 – Sachbearbeiterinnen / Sachbearbeiter (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1523756)
 
@@ -62,6 +139,17 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 17.12.2026
 - Bewerbungsfrist: 14.01.2027
+
+## [1512881 – Die Direktion X-Financial Intelligence Unit (FIU) sucht eine Referentin bzw. einen Referenten (m/w/d) im Bereich operative Analysen-Neue Technologien](https://www.interamt.de/koop/app/stelle?id=1512881)
+
+- Arbeitgeber: Generalzolldirektion Bonn
+- Besoldung: A13h - A14
+- Entgelt: TVöD-Bund E 13
+- Ort: 50829 Köln
+- Entfernung: 73 km
+- Dienstort: Hybrid
+- Eingestellt: 17.12.2026
+- Bewerbungsfrist: 17.01.2027
 
 ## [1523275 – IT-Administrator\*in (IT-Infrastruktur) (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1523275)
 
@@ -359,92 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 10.12.2026
 - Bewerbungsfrist: 17.01.2027
-
-## [1520484 – Verfahrensbetreuer (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520484)
-
-- Arbeitgeber: Stadt Ratingen
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10
-- Ort: 40878 Ratingen
-- Entfernung: 50 km
-- Dienstort: Hybrid
-- Eingestellt: 09.12.2026
-- Bewerbungsfrist: 30.12.2026
-
-## [1520460 – Software Asset Manager/Software Asset Managerin Schwerpunkt Vertragsmanagement (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1520460)
-
-- Arbeitgeber: Landschaftsverband Westfalen-Lippe
-- Besoldung: A12
-- Entgelt: TVöD-VKA E 12
-- Ort: 48145 Münster
-- Entfernung: 52 km
-- Dienstort: Hybrid
-- Eingestellt: 09.12.2026
-- Bewerbungsfrist: 04.01.2027
-
-## [1520455 – IT-Standortverantwortung (w/m/d) in der LWL-Klinik Lengerich](https://www.interamt.de/koop/app/stelle?id=1520455)
-
-- Arbeitgeber: Landschaftsverband Westfalen-Lippe
-- Besoldung: A11
-- Entgelt: TVöD-VKA E 9b - TVöD-VKA E 11
-- Ort: 49525 Lengerich
-- Entfernung: 80 km
-- Dienstort: Hybrid
-- Eingestellt: 09.12.2026
-- Bewerbungsfrist: 04.01.2027
-
-## [1520418 – IT-/OT Koordinator/in Infrastruktur und Informationssicherheit (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520418)
-
-- Arbeitgeber: Stadt Niederkassel
-- Besoldung: –
-- Entgelt: TVöD-VKA E 11
-- Ort: 53859 Niederkassel
-- Entfernung: 84 km
-- Dienstort: Hybrid
-- Eingestellt: 09.12.2026
-- Bewerbungsfrist: 13.01.2027
-
-## [1517882 – IT-Unterstützung Landtagswahl (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1517882)
-
-- Arbeitgeber: Stadt Münster
-- Besoldung: –
-- Entgelt: TVöD-VKA E 4
-- Ort: 48143 Münster
-- Entfernung: 52 km
-- Dienstort: Vor Ort
-- Eingestellt: 09.12.2026
-- Bewerbungsfrist: 20.12.2026
-
-## [1520078 – Fachinformatik Application-Management DMS/ECM (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1520078)
-
-- Arbeitgeber: Ostwestfalen-Lippe-IT
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10
-- Ort: 33100 Paderborn
-- Entfernung: 92 km
-- Dienstort: Hybrid
-- Eingestellt: 08.12.2026
-- Bewerbungsfrist: 03.01.2027
-
-## [1520022 – IT-Administrator/in](https://www.interamt.de/koop/app/stelle?id=1520022)
-
-- Arbeitgeber: Stadt Wiehl
-- Besoldung: –
-- Entgelt: TVöD-VKA E 11
-- Ort: 51674 Wiehl
-- Entfernung: 64 km
-- Dienstort: Vor Ort
-- Eingestellt: 08.12.2026
-- Bewerbungsfrist: 24.01.2027
-
-## [1519467 – Systemadministrator/in (m/w/d) Netzwerk](https://www.interamt.de/koop/app/stelle?id=1519467)
-
-- Arbeitgeber: Stadt Krefeld
-- Besoldung: –
-- Entgelt: TVöD-VKA E 11
-- Ort: 47803 Krefeld
-- Entfernung: 68 km
-- Dienstort: Hybrid
-- Eingestellt: 07.12.2026
-- Bewerbungsfrist: 03.01.2027
 
