@@ -1,12 +1,67 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-18T11:39:05.337Z
+Letzte Aktualisierung: 2026-12-20T11:13:43.052Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 96 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 101 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1524803 – Referentin/Referent (w/m/d) Cyber Defense Datenanalyse und Dashboards](https://www.interamt.de/koop/app/stelle?id=1524803)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: A14
+- Entgelt: TVöD-Bund E 14
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 15.01.2027
+
+## [1524794 – Referent\*in (w/m/d) IT-Architektur & Digitalisierung für die ASG](https://www.interamt.de/koop/app/stelle?id=1524794)
+
+- Arbeitgeber: Universität zu Köln
+- Besoldung: –
+- Entgelt: TV-L E 12 - TV-L E 13
+- Ort: 50931 Köln
+- Entfernung: 76 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 24.01.2027
+
+## [1524778 – Co-Leitung des Föderierten Kompetenzzentrums Informationssicherheit (FK-IS.NDS) (m/w/d), Schwerpunkt SOC/CSIRT](https://www.interamt.de/koop/app/stelle?id=1524778)
+
+- Arbeitgeber: Universität Osnabrück
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 49074 Osnabrück
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 03.01.2027
+
+## [1524758 – Mitarbeitende im Bereich Security Operations und Incident Handling (SOC/CSIRT) (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1524758)
+
+- Arbeitgeber: Universität Osnabrück
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 49074 Osnabrück
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 10.01.2027
+
+## [1524752 – Eine Sachbearbeiterin /ein Sachbearbeiter (m/w/d) für das Referat S7 Koordinierung Datenlabore, IT-Services](https://www.interamt.de/koop/app/stelle?id=1524752)
+
+- Arbeitgeber: Bundesministerium für Digitales und Staatsmodernisierung (BMDS)
+- Besoldung: A9g - A12
+- Entgelt: TVöD-Bund E 12
+- Ort: 53103 Bonn
+- Entfernung: 91 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 04.01.2027
 
 ## [1524515 – Referentin bzw. Referent (m/w/d) für den Bereich Digitalisierung, Elektronische Verwaltungsarbeit](https://www.interamt.de/koop/app/stelle?id=1524515)
 
@@ -62,6 +117,17 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Vor Ort
 - Eingestellt: 18.12.2026
 - Bewerbungsfrist: 14.01.2027
+
+## [1524213 – IT Forensiker/ IT Forensikerinnen (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1524213)
+
+- Arbeitgeber: Landeskriminalamt NRW
+- Besoldung: –
+- Entgelt: TV-L E 11 - TV-L E 12
+- Ort: 40221 Düsseldorf
+- Entfernung: 59 km
+- Dienstort: Hybrid
+- Eingestellt: 18.12.2026
+- Bewerbungsfrist: 15.01.2027
 
 ## [1517889 – Spezialistin / Spezialist (m/w/d) für Recruiting im Geschäftsbereich Statistik](https://www.interamt.de/koop/app/stelle?id=1517889)
 
@@ -349,17 +415,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 14.12.2026
 - Bewerbungsfrist: 03.01.2027
 
-## [1521692 – System Engineer (w/m/d)im Referat Systemarchitektur und Betriebsplattformen (C23)](https://www.interamt.de/koop/app/stelle?id=1521692)
-
-- Arbeitgeber: Statistisches Bundesamt (Destatis)
-- Besoldung: –
-- Entgelt: TVöD-Bund E 13
-- Ort: 53117 Bonn 65189 Wiesbaden
-- Entfernung: 91 - 169 km
-- Dienstort: Hybrid
-- Eingestellt: 11.12.2026
-- Bewerbungsfrist: 07.01.2027
-
 ## [1521668 – Netzwerkadministrator\*in / IT-Systemadministrator\*in (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1521668)
 
 - Arbeitgeber: Deutsche Sporthochschule Köln
@@ -391,60 +446,5 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Entfernung: 94 km
 - Dienstort: Hybrid
 - Eingestellt: 11.12.2026
-- Bewerbungsfrist: 17.01.2027
-
-## [1521632 – IT Provider Managerin / IT Provider Manager (w/m/d) im Referat T 31 -IT-Strategie und IT-Planung-](https://www.interamt.de/koop/app/stelle?id=1521632)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: A13h - A14
-- Entgelt: TVöD-Bund E 13 - TVöD-Bund E 14
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 11.12.2026
-- Bewerbungsfrist: 07.01.2027
-
-## [1521402 – Sachbearbeitung Betreuung Firewall und Netzwerk](https://www.interamt.de/koop/app/stelle?id=1521402)
-
-- Arbeitgeber: Bundesanstalt für Post und Telekommunikation Deutsche Bundespost
-- Besoldung: A9g - A13
-- Entgelt: FH / Bachelor
-- Ort: 53175 Bonn
-- Entfernung: 95 km
-- Dienstort: Hybrid
-- Eingestellt: 11.12.2026
-- Bewerbungsfrist: 08.01.2027
-
-## [1521262 – Anwendungsbetreuerin / Anwendungsbetreuer (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1521262)
-
-- Arbeitgeber: Universitätsstadt Siegen
-- Besoldung: –
-- Entgelt: TVöD-Bund E 10
-- Ort: 57072 Siegen
-- Entfernung: 82 km
-- Dienstort: Vor Ort
-- Eingestellt: 10.12.2026
-- Bewerbungsfrist: 04.01.2027
-
-## [1521069 – Senior-Spezialist\*in zur Betreuung von Standardapplikationen (w/m/d) für den Bereich Standardsoftware und -plattformen](https://www.interamt.de/koop/app/stelle?id=1521069)
-
-- Arbeitgeber: Bundesanstalt für Finanzdienstleistungsaufsicht
-- Besoldung: A13h - A14
-- Entgelt: TVöD-Bund E 13
-- Ort: 53117 Bonn
-- Entfernung: 91 km
-- Dienstort: Hybrid
-- Eingestellt: 10.12.2026
-- Bewerbungsfrist: 07.01.2027
-
-## [1520817 – Mitarbeiter/in in Technik und Verwaltung (w/m/d) als Informationssicherheitsmanager/in](https://www.interamt.de/koop/app/stelle?id=1520817)
-
-- Arbeitgeber: Westfälische Hochschule Gelsenkirchen Bocholt Recklinghausen
-- Besoldung: –
-- Entgelt: TV-L E 13
-- Ort: 45897 Gelsenkirchen
-- Entfernung: 30 km
-- Dienstort: Hybrid
-- Eingestellt: 10.12.2026
 - Bewerbungsfrist: 17.01.2027
 
