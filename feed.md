@@ -1,12 +1,78 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-21T13:35:39.405Z
+Letzte Aktualisierung: 2026-12-22T12:59:50.215Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 103 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 105 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1525880 – Spezialist\*in für IAM & IT-Infrastruktur (m/w/d) | EG 13 TV-L](https://www.interamt.de/koop/app/stelle?id=1525880)
+
+- Arbeitgeber: Folkwang Universität der Künste
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 45239 Essen
+- Entfernung: 35 km
+- Dienstort: Hybrid
+- Eingestellt: 22.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1525879 – IT-Systemadministrator\*innen](https://www.interamt.de/koop/app/stelle?id=1525879)
+
+- Arbeitgeber: Rheinische Friedrich-Wilhelms-Universität Bonn
+- Besoldung: –
+- Entgelt: TV-L E 11
+- Ort: 53113 Bonn
+- Entfernung: 91 km
+- Dienstort: Hybrid
+- Eingestellt: 22.12.2026
+- Bewerbungsfrist: 31.01.2027
+
+## [1525869 – IT-Architektur-Spezialist\*in für EAM & Service Portfolio Management (m/w/d) | EG 13 TV-L](https://www.interamt.de/koop/app/stelle?id=1525869)
+
+- Arbeitgeber: Folkwang Universität der Künste
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 45239 Essen
+- Entfernung: 35 km
+- Dienstort: Hybrid
+- Eingestellt: 22.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1525861 – Chief Information Security Officer (CISO) (EG 13 TV-L)](https://www.interamt.de/koop/app/stelle?id=1525861)
+
+- Arbeitgeber: Folkwang Universität der Künste
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 45239 Essen
+- Entfernung: 35 km
+- Dienstort: Hybrid
+- Eingestellt: 22.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1524540 – Referentin/Referent (w/m/d) für Softwareentwicklung und digitale Plattformen Referat Zentrale Austauschplattform mit der Wirtschaft](https://www.interamt.de/koop/app/stelle?id=1524540)
+
+- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
+- Besoldung: –
+- Entgelt: TVöD-Bund E 14
+- Ort: 53175 Bonn
+- Entfernung: 94 km
+- Dienstort: Hybrid
+- Eingestellt: 22.12.2026
+- Bewerbungsfrist: 05.01.2027
+
+## [1525425 – Sachbearbeiterin / Sachbearbeiter (m/w/d) für das Referat 72 im Bereich Infrastruktur](https://www.interamt.de/koop/app/stelle?id=1525425)
+
+- Arbeitgeber: Ministerium des Innern des Landes NRW
+- Besoldung: –
+- Entgelt: TV-L E 9b - TV-L E 11
+- Ort: 40217 Düsseldorf
+- Entfernung: 59 km
+- Dienstort: Hybrid
+- Eingestellt: 21.12.2026
+- Bewerbungsfrist: 19.01.2027
 
 ## [1525395 – Expertin/Experte (w/m/d) Cyber Defense Datenanalyse und Dashboards](https://www.interamt.de/koop/app/stelle?id=1525395)
 
@@ -283,39 +349,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Eingestellt: 17.12.2026
 - Bewerbungsfrist: 17.01.2027
 
-## [1523275 – IT-Administrator\*in (IT-Infrastruktur) (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1523275)
-
-- Arbeitgeber: Stadt Recklinghausen
-- Besoldung: –
-- Entgelt: TVöD-VKA E 10 - TVöD-VKA E 11
-- Ort: 45657 Recklinghausen
-- Entfernung: 22 km
-- Dienstort: Hybrid
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 17.01.2027
-
-## [1523121 – Digitalisierungsberater/-in (m/w/d) – Schwerpunkt Dokumentenmanagementsysteme](https://www.interamt.de/koop/app/stelle?id=1523121)
-
-- Arbeitgeber: ITK Rheinland
-- Besoldung: –
-- Entgelt: TVöD-VKA E 9a - TVöD-VKA E 10
-- Ort: 41460 Neuss
-- Entfernung: 64 km
-- Dienstort: Hybrid
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 16.01.2027
-
-## [1523119 – Mitarbeiter/-in im Bereich Automatisation (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1523119)
-
-- Arbeitgeber: ITK Rheinland
-- Besoldung: –
-- Entgelt: TVöD-VKA E 9a - TVöD-VKA E 9b
-- Ort: 41460 Neuss
-- Entfernung: 64 km
-- Dienstort: Hybrid
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 16.01.2027
-
 ## [1523065 – Leitung (w/m/d) des Teams Grundsatz und Strategie für Staat und Gesellschaft](https://www.interamt.de/koop/app/stelle?id=1523065)
 
 - Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
@@ -414,37 +447,4 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 16.12.2026
 - Bewerbungsfrist: 06.01.2027
-
-## [1522700 – Digitalisierungsberater (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1522700)
-
-- Arbeitgeber: Deutsche Rentenversicherung Nord Ost West Informationstechnik GmbH
-- Besoldung: –
-- Entgelt: TV-TgDRV-Beschaeftigte E11 - TV-TgDRV-Beschaeftigte E12
-- Ort: 48147 Münster
-- Entfernung: 52 km
-- Dienstort: Hybrid
-- Eingestellt: 15.12.2026
-- Bewerbungsfrist: 10.01.2027
-
-## [1521924 – Referentin/Referent (w/m/d) im Referat KRITIS-Sektoren Energie und Siedlungsabfallentsorgung](https://www.interamt.de/koop/app/stelle?id=1521924)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: A13h
-- Entgelt: TVöD-Bund E 13
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 14.12.2026
-- Bewerbungsfrist: 03.01.2027
-
-## [1521899 – Sachbearbeitung Information & Kommunikation (m/w/d) i. V. m. Einsatzführungsdienst](https://www.interamt.de/koop/app/stelle?id=1521899)
-
-- Arbeitgeber: Stadt Langenfeld
-- Besoldung: A10
-- Entgelt: –
-- Ort: 40764 Langenfeld (Rhld.)
-- Entfernung: 57 km
-- Dienstort: Vor Ort
-- Eingestellt: 14.12.2026
-- Bewerbungsfrist: 08.01.2027
 
