@@ -1,12 +1,78 @@
 # INTERAMT – IT-Stellen im Umkreis von Dortmund
 
-Letzte Aktualisierung: 2026-12-22T12:59:50.215Z
+Letzte Aktualisierung: 2026-12-23T12:44:08.116Z
 
 Treffer: 40 – 100 km Luftlinie um 44135 Dortmund
 
-Angezeigt: 40 von 105 Treffern (maximal 40, neueste zuerst).
+Angezeigt: 40 von 110 Treffern (maximal 40, neueste zuerst).
 
 Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäftigte.
+
+## [1526617 – Fachinformatiker\*in / IT-Administrator\*in](https://www.interamt.de/koop/app/stelle?id=1526617)
+
+- Arbeitgeber: Technische Universität Dortmund
+- Besoldung: –
+- Entgelt: TV-L E 11
+- Ort: 44227 Dortmund
+- Entfernung: 6 km
+- Dienstort: Hybrid
+- Eingestellt: 23.12.2026
+- Bewerbungsfrist: 19.01.2027
+
+## [1526474 – Rechenzentrums-Manager\*in (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1526474)
+
+- Arbeitgeber: Stadt Hagen
+- Besoldung: A11
+- Entgelt: TVöD-VKA E 11
+- Ort: 58095 Hagen
+- Entfernung: 17 km
+- Dienstort: Hybrid
+- Eingestellt: 23.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1526361 – Projektleitung (m/w/d) Intranet/Internet](https://www.interamt.de/koop/app/stelle?id=1526361)
+
+- Arbeitgeber: Kreis Wesel
+- Besoldung: –
+- Entgelt: TVöD-VKA E 11
+- Ort: 46483 Wesel
+- Entfernung: 62 km
+- Dienstort: Hybrid
+- Eingestellt: 23.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1526274 – Senior IT-Projektleiter\*in (w/m/d)](https://www.interamt.de/koop/app/stelle?id=1526274)
+
+- Arbeitgeber: Fernuniversität in Hagen
+- Besoldung: –
+- Entgelt: TV-L E 13
+- Ort: 58097 Hagen
+- Entfernung: 16 km
+- Dienstort: Hybrid
+- Eingestellt: 23.12.2026
+- Bewerbungsfrist: 17.01.2027
+
+## [1526218 – Sachbearbeiterin/Sachbearbeiter "Netzwerk / Software-Defined Networks" (m/w/d) für das Referat 615 IT- und Cyberkompetenzzentrum im Verfassungsschutz](https://www.interamt.de/koop/app/stelle?id=1526218)
+
+- Arbeitgeber: Ministerium des Innern des Landes NRW
+- Besoldung: A9g - A12
+- Entgelt: TV-L E 10 - TV-L E 12
+- Ort: 40217 Düsseldorf
+- Entfernung: 59 km
+- Dienstort: Vor Ort
+- Eingestellt: 22.12.2026
+- Bewerbungsfrist: 29.01.2027
+
+## [1526028 – Testmanagerin/Testmanager (m/w/d) für komplexe Softwareentwicklung](https://www.interamt.de/koop/app/stelle?id=1526028)
+
+- Arbeitgeber: Bundesverwaltungsamt
+- Besoldung: A9g - A11
+- Entgelt: TVöD-Bund E 10 - TVöD-Bund E 11
+- Ort: 50829 Köln
+- Entfernung: 73 km
+- Dienstort: Hybrid
+- Eingestellt: 22.12.2026
+- Bewerbungsfrist: 12.01.2027
 
 ## [1525880 – Spezialist\*in für IAM & IT-Infrastruktur (m/w/d) | EG 13 TV-L](https://www.interamt.de/koop/app/stelle?id=1525880)
 
@@ -348,72 +414,6 @@ Bereich: IT und Telekommunikation. Dienstverhältnis: Beamte oder Tarifbeschäft
 - Dienstort: Hybrid
 - Eingestellt: 17.12.2026
 - Bewerbungsfrist: 17.01.2027
-
-## [1523065 – Leitung (w/m/d) des Teams Grundsatz und Strategie für Staat und Gesellschaft](https://www.interamt.de/koop/app/stelle?id=1523065)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: A15
-- Entgelt: TVöD-Bund E 15
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 19.01.2027
-
-## [1522957 – Bürosachbearbeiterin/Bürosachbearbeiter (w/m/d) im Referat S13 IT-Grundschutz und Mindeststandards](https://www.interamt.de/koop/app/stelle?id=1522957)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: A6m
-- Entgelt: TVöD-Bund E 6
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 17.01.2027
-
-## [1522947 – Leiter\*in - Kundenservice / IT-Servicemanagement](https://www.interamt.de/koop/app/stelle?id=1522947)
-
-- Arbeitgeber: Kreis Unna
-- Besoldung: –
-- Entgelt: TVöD-VKA E 11
-- Ort: 59425 Unna
-- Entfernung: 17 km
-- Dienstort: Hybrid
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 15.01.2027
-
-## [1522943 – IT-Referentin oder IT-Referenten (m/w/d) im zentralen Serverbetrieb - Köln](https://www.interamt.de/koop/app/stelle?id=1522943)
-
-- Arbeitgeber: Bundesamt für Verfassungsschutz
-- Besoldung: A14
-- Entgelt: TVöD-Bund E 13
-- Ort: 50765 Köln
-- Entfernung: 68 km
-- Dienstort: Vor Ort
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 27.01.2027
-
-## [1522909 – Bürosachbearbeiterin/Bürosachbearbeiter (w/m/d) im Referat T 38](https://www.interamt.de/koop/app/stelle?id=1522909)
-
-- Arbeitgeber: Bundesamt für Sicherheit in der Informationstechnik
-- Besoldung: –
-- Entgelt: TVöD-Bund E 8
-- Ort: 53175 Bonn
-- Entfernung: 94 km
-- Dienstort: Hybrid
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 13.01.2027
-
-## [1522907 – Softwareentwickler/-innen (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1522907)
-
-- Arbeitgeber: Bundesamt für Verfassungsschutz
-- Besoldung: A11
-- Entgelt: TVöD-Bund E 12
-- Ort: 50765 Köln
-- Entfernung: 68 km
-- Dienstort: Vor Ort
-- Eingestellt: 16.12.2026
-- Bewerbungsfrist: 27.01.2027
 
 ## [1522891 – Teilzeitkraft / Werkstudent\*in im Bereich open data (m/w/d)](https://www.interamt.de/koop/app/stelle?id=1522891)
 
